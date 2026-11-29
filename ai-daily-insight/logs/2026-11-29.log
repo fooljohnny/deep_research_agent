@@ -1,0 +1,149 @@
+02:54:01  INFO      ai-daily-insight  Log file: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/logs/2026-11-29.log
+02:54:01  INFO      ai-daily-insight  === AI Daily Insight Pipeline — 2026-11-29 ===
+02:54:01  INFO      ai-daily-insight  [1/5] Fetching content from all sources …
+02:54:01  INFO      fetch  Fetching RSS: arXiv cs.AI …
+02:54:01  INFO      fetch    → arXiv cs.AI: 0 new item(s)
+02:54:01  INFO      fetch  Fetching RSS: arXiv cs.LG …
+02:54:01  INFO      fetch    → arXiv cs.LG: 0 new item(s)
+02:54:01  INFO      fetch  Fetching RSS: arXiv cs.CL …
+02:54:01  INFO      fetch    → arXiv cs.CL: 0 new item(s)
+02:54:01  INFO      fetch  Fetching RSS: OpenAI Blog …
+02:54:02  INFO      fetch    → OpenAI Blog: 0 new item(s)
+02:54:02  INFO      fetch  Fetching RSS: Google DeepMind Blog …
+02:54:02  INFO      fetch    → Google DeepMind Blog: 0 new item(s)
+02:54:02  INFO      fetch  Fetching RSS: Google AI Blog …
+02:54:02  INFO      fetch    → Google AI Blog: 0 new item(s)
+02:54:02  INFO      fetch  Fetching RSS: TechCrunch AI …
+02:54:02  INFO      fetch    → TechCrunch AI: 3 new item(s)
+02:54:02  INFO      fetch  Fetching RSS: VentureBeat AI …
+02:54:02  INFO      fetch    → VentureBeat AI: 0 new item(s)
+02:54:02  INFO      fetch  Fetching RSS: Crunchbase News …
+02:54:02  INFO      fetch    → Crunchbase News: 0 new item(s)
+02:54:02  INFO      fetch  Fetching Anthropic Blog …
+02:54:03  INFO      fetch    → Anthropic Blog: 0 new item(s)
+02:54:03  INFO      fetch  Fetching Meta AI Blog …
+02:54:04  INFO      fetch    → Meta AI Blog: 0 new item(s)
+02:54:04  INFO      fetch  Fetching GitHub Trending (AI/ML) …
+02:54:05  INFO      fetch    → GitHub Trending: 0 new item(s)
+02:54:05  INFO      fetch  Fetching HuggingFace Trending Models …
+02:54:05  INFO      fetch    → HuggingFace Trending: 1 new item(s)
+02:54:05  INFO      fetch  Total fresh items: 4
+02:54:05  INFO      ai-daily-insight  Collected 4 fresh article(s).
+02:54:05  INFO      ai-daily-insight  Fetching metrics snapshot for insight …
+02:54:06  INFO      metrics  Metrics saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/metrics/2026-11-29.json
+02:54:06  INFO      metrics  Metrics report: arXiv=unknown, GitHub=16, HF=20
+02:54:06  INFO      ai-daily-insight  [2/5] Running structural change analysis …
+02:54:06  INFO      analyze  Stage-1: 4 articles → 1 batch(es), 30 per batch, model=openai/gpt-oss-120b
+02:54:06  INFO      analyze  Analyzing batch 1/1 (4 articles) …
+02:54:06  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:54:10  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:54:10  INFO      analyze  Stage-1 complete: Baidu's ERNIE‑5.5‑Flash‑Preview and Japan's Homegrown AI Signal Incremental Shifts Amid Rising Legal Tensions  (tokens: 1724 prompt + 1894 completion = 3618 total)
+02:54:10  INFO      analyze  Core insight: 今日的结构性变化集中在 Baidu 推出的 ERNIE‑5.5‑Flash‑Preview 以及日本本土化 AI 赛道的初步布局，同时 OpenAI 与 Apple 的诉讼凸显 AI 产业的法律风险上升。
+02:54:10  INFO      ai-daily-insight  Title: Baidu's ERNIE‑5.5‑Flash‑Preview and Japan's Homegrown AI Signal Incremental Shifts Amid Rising Legal Tensions
+02:54:10  INFO      ai-daily-insight  Keywords: ERNIE-5.5-Flash-Preview, Baidu, FlashAttention, Sakana AI, Japan industrial AI, OpenAI, Apple lawsuit, Anthropic, Claude, AI alignment, legal risk
+02:54:10  INFO      ai-daily-insight  [3/5] Comparing against historical trends …
+02:54:10  INFO      trend  Loaded 26 historical record(s) (up to 30 days back)
+02:54:10  INFO      trend  Trend report: 7 signal(s) — 基础设施(continuous_trend), 应用层(continuous_trend), 风险信号(continuous_trend), 技术层(emerging_topic), 应用层(emerging_topic)
+02:54:10  INFO      trend  Overall novelty: 0.732
+02:54:10  INFO      trend  History saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/history/2026-11-29.json
+02:54:10  INFO      ai-daily-insight  [4/5] Generating trend charts …
+02:54:11  INFO      matplotlib.font_manager  Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+02:54:12  INFO      matplotlib.font_manager  generated new fontManager
+02:54:13  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-29_arxiv_capability.png
+02:54:13  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-29_github_stars.png
+02:54:13  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-29_hf_downloads.png
+02:54:13  INFO      ai-daily-insight  [5/5] Generating Markdown insight post …
+02:54:13  INFO      generate  Sending analysis + trends to LLM (openai/gpt-oss-120b) for Stage-2 generation …
+02:54:13  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:54:13  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+02:54:13  INFO      openai._base_client  Retrying request to /chat/completions in 9.000000 seconds
+02:54:28  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:54:28  INFO      generate  Blog post written to /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/2026-11-29.md (3004 chars)  (tokens: 4587 prompt + 2406 completion = 6993 total)
+02:54:28  INFO      ai-daily-insight  === Pipeline complete (26.9s) ===
+
+========================================================================
+  PIPELINE SUMMARY — 2026-11-29
+========================================================================
+
+  Total elapsed:       26.9s
+  Blog post:           content/2026-11-29.md (3,004 chars)
+  Log file:            logs/2026-11-29.log
+
+  ── Fetch ─────────────────────────────────────────────────
+  Sources:             13 (9 ok, 4 fail)
+  Articles fetched:    126
+  New (after dedup):   4
+  Fetch time:          4.6s
+
+  Source                       Method  Status Fetched   New   Time
+  ──────────────────────────── ─────── ───── ─────── ───── ──────
+  arXiv cs.AI                  RSS     fail        0     0   0.1s
+  arXiv cs.LG                  RSS     fail        0     0   0.0s
+  arXiv cs.CL                  RSS     fail        0     0   0.0s
+  OpenAI Blog                  RSS     ok         15     0   0.5s
+  Google DeepMind Blog         RSS     ok         15     0   0.1s
+  Google AI Blog               RSS     ok         15     0   0.5s
+  TechCrunch AI                RSS     ok         15     3   0.1s
+  VentureBeat AI               RSS     fail        0     0   0.1s
+  Crunchbase News              RSS     ok         10     0   0.1s
+  Anthropic Blog               scrape  ok         15     0   0.1s
+  Meta AI Blog                 scrape  ok         10     0   1.1s
+  GitHub Trending              scrape  ok         16     0   1.8s
+  HuggingFace Trending         API     ok         15     1   0.1s
+
+  ── LLM Token Usage ───────────────────────────────────────
+  Model:               openai/gpt-oss-120b
+  Stage-1 (analyze):    1,724 prompt +  1,894 completion =   3,618 total
+  Stage-2 (generate):   4,587 prompt +  2,406 completion =   6,993 total
+  Grand total tokens:   10,611
+
+  ── Trend Analysis ────────────────────────────────────────
+  History days:        26
+  Has enough history:  True
+  Trend signals:       7
+  Overall novelty:     0.732
+  New keywords:        AI alignment, Apple lawsuit, Baidu, Claude, ERNIE-5.5-Flash-Preview, FlashAttention, Japan industrial AI, Sakana AI, legal risk
+  Rising keywords:     Anthropic
+  Fading keywords:     AI governance
+
+========================================================================
+02:54:28  INFO      ai-daily-insight  ========================================================================
+02:54:28  INFO      ai-daily-insight  PIPELINE SUMMARY — 2026-11-29
+02:54:28  INFO      ai-daily-insight  ========================================================================
+02:54:28  INFO      ai-daily-insight  Total elapsed:       26.9s
+02:54:28  INFO      ai-daily-insight  Blog post:           content/2026-11-29.md (3,004 chars)
+02:54:28  INFO      ai-daily-insight  Log file:            logs/2026-11-29.log
+02:54:28  INFO      ai-daily-insight  ── Fetch ─────────────────────────────────────────────────
+02:54:28  INFO      ai-daily-insight  Sources:             13 (9 ok, 4 fail)
+02:54:28  INFO      ai-daily-insight  Articles fetched:    126
+02:54:28  INFO      ai-daily-insight  New (after dedup):   4
+02:54:28  INFO      ai-daily-insight  Fetch time:          4.6s
+02:54:28  INFO      ai-daily-insight  Source                       Method  Status Fetched   New   Time
+02:54:28  INFO      ai-daily-insight  ──────────────────────────── ─────── ───── ─────── ───── ──────
+02:54:28  INFO      ai-daily-insight  arXiv cs.AI                  RSS     fail        0     0   0.1s
+02:54:28  INFO      ai-daily-insight  arXiv cs.LG                  RSS     fail        0     0   0.0s
+02:54:28  INFO      ai-daily-insight  arXiv cs.CL                  RSS     fail        0     0   0.0s
+02:54:28  INFO      ai-daily-insight  OpenAI Blog                  RSS     ok         15     0   0.5s
+02:54:28  INFO      ai-daily-insight  Google DeepMind Blog         RSS     ok         15     0   0.1s
+02:54:28  INFO      ai-daily-insight  Google AI Blog               RSS     ok         15     0   0.5s
+02:54:28  INFO      ai-daily-insight  TechCrunch AI                RSS     ok         15     3   0.1s
+02:54:28  INFO      ai-daily-insight  VentureBeat AI               RSS     fail        0     0   0.1s
+02:54:28  INFO      ai-daily-insight  Crunchbase News              RSS     ok         10     0   0.1s
+02:54:28  INFO      ai-daily-insight  Anthropic Blog               scrape  ok         15     0   0.1s
+02:54:28  INFO      ai-daily-insight  Meta AI Blog                 scrape  ok         10     0   1.1s
+02:54:28  INFO      ai-daily-insight  GitHub Trending              scrape  ok         16     0   1.8s
+02:54:28  INFO      ai-daily-insight  HuggingFace Trending         API     ok         15     1   0.1s
+02:54:28  INFO      ai-daily-insight  ── LLM Token Usage ───────────────────────────────────────
+02:54:28  INFO      ai-daily-insight  Model:               openai/gpt-oss-120b
+02:54:28  INFO      ai-daily-insight  Stage-1 (analyze):    1,724 prompt +  1,894 completion =   3,618 total
+02:54:28  INFO      ai-daily-insight  Stage-2 (generate):   4,587 prompt +  2,406 completion =   6,993 total
+02:54:28  INFO      ai-daily-insight  Grand total tokens:   10,611
+02:54:28  INFO      ai-daily-insight  ── Trend Analysis ────────────────────────────────────────
+02:54:28  INFO      ai-daily-insight  History days:        26
+02:54:28  INFO      ai-daily-insight  Has enough history:  True
+02:54:28  INFO      ai-daily-insight  Trend signals:       7
+02:54:28  INFO      ai-daily-insight  Overall novelty:     0.732
+02:54:28  INFO      ai-daily-insight  New keywords:        AI alignment, Apple lawsuit, Baidu, Claude, ERNIE-5.5-Flash-Preview, FlashAttention, Japan industrial AI, Sakana AI, legal risk
+02:54:28  INFO      ai-daily-insight  Rising keywords:     Anthropic
+02:54:28  INFO      ai-daily-insight  Fading keywords:     AI governance
+02:54:28  INFO      ai-daily-insight  ========================================================================
