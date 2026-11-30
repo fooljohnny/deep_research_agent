@@ -1,0 +1,145 @@
+03:13:22  INFO      ai-daily-insight  Log file: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/logs/2026-11-30.log
+03:13:22  INFO      ai-daily-insight  === AI Daily Insight Pipeline — 2026-11-30 ===
+03:13:22  INFO      ai-daily-insight  [1/5] Fetching content from all sources …
+03:13:22  INFO      fetch  Fetching RSS: arXiv cs.AI …
+03:13:22  INFO      fetch    → arXiv cs.AI: 0 new item(s)
+03:13:22  INFO      fetch  Fetching RSS: arXiv cs.LG …
+03:13:22  INFO      fetch    → arXiv cs.LG: 0 new item(s)
+03:13:22  INFO      fetch  Fetching RSS: arXiv cs.CL …
+03:13:22  INFO      fetch    → arXiv cs.CL: 0 new item(s)
+03:13:22  INFO      fetch  Fetching RSS: OpenAI Blog …
+03:13:23  INFO      fetch    → OpenAI Blog: 0 new item(s)
+03:13:23  INFO      fetch  Fetching RSS: Google DeepMind Blog …
+03:13:23  INFO      fetch    → Google DeepMind Blog: 0 new item(s)
+03:13:23  INFO      fetch  Fetching RSS: Google AI Blog …
+03:13:24  INFO      fetch    → Google AI Blog: 0 new item(s)
+03:13:24  INFO      fetch  Fetching RSS: TechCrunch AI …
+03:13:24  INFO      fetch    → TechCrunch AI: 3 new item(s)
+03:13:24  INFO      fetch  Fetching RSS: VentureBeat AI …
+03:13:24  INFO      fetch    → VentureBeat AI: 0 new item(s)
+03:13:24  INFO      fetch  Fetching RSS: Crunchbase News …
+03:13:24  INFO      fetch    → Crunchbase News: 0 new item(s)
+03:13:24  INFO      fetch  Fetching Anthropic Blog …
+03:13:24  INFO      fetch    → Anthropic Blog: 0 new item(s)
+03:13:24  INFO      fetch  Fetching Meta AI Blog …
+03:13:26  INFO      fetch    → Meta AI Blog: 0 new item(s)
+03:13:26  INFO      fetch  Fetching GitHub Trending (AI/ML) …
+03:13:28  INFO      fetch    → GitHub Trending: 0 new item(s)
+03:13:28  INFO      fetch  Fetching HuggingFace Trending Models …
+03:13:28  INFO      fetch    → HuggingFace Trending: 1 new item(s)
+03:13:28  INFO      fetch  Total fresh items: 4
+03:13:28  INFO      ai-daily-insight  Collected 4 fresh article(s).
+03:13:28  INFO      ai-daily-insight  Fetching metrics snapshot for insight …
+03:13:29  INFO      metrics  Metrics saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/metrics/2026-11-30.json
+03:13:29  INFO      metrics  Metrics report: arXiv=unknown, GitHub=16, HF=20
+03:13:29  INFO      ai-daily-insight  [2/5] Running structural change analysis …
+03:13:29  INFO      analyze  Stage-1: 4 articles → 1 batch(es), 30 per batch, model=openai/gpt-oss-120b
+03:13:29  INFO      analyze  Analyzing batch 1/1 (4 articles) …
+03:13:29  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+03:13:34  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+03:13:34  INFO      analyze  Stage-1 complete: AI结构性变化：可穿戴健康突破、资本收紧与伦理警示  (tokens: 1735 prompt + 2245 completion = 3980 total)
+03:13:34  INFO      analyze  Core insight: AI在可穿戴健康场景加速落地的同时，资本收紧与隐私伦理风险同步显现，预示行业进入新赛道的双刃剑局面。
+03:13:34  INFO      ai-daily-insight  Title: AI结构性变化：可穿戴健康突破、资本收紧与伦理警示
+03:13:34  INFO      ai-daily-insight  Keywords: Inkling-2-Mini, GGUF, smart contact lenses, smart bandages, wearable AI, medical AI, Rocket startup, Accel, Salesforce Ventures, AI ethics, privacy, AI funding, TechCrunch, HuggingFace
+03:13:34  INFO      ai-daily-insight  [3/5] Comparing against historical trends …
+03:13:34  INFO      trend  Loaded 26 historical record(s) (up to 30 days back)
+03:13:34  INFO      trend  Trend report: 6 signal(s) — 基础设施(continuous_trend), 资本信号(continuous_trend), 技术层(emerging_topic), 应用层(emerging_topic), 资本信号(emerging_topic)
+03:13:34  INFO      trend  Overall novelty: 0.770
+03:13:34  INFO      trend  History saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/history/2026-11-30.json
+03:13:34  INFO      ai-daily-insight  [4/5] Generating trend charts …
+03:13:35  INFO      matplotlib.font_manager  Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+03:13:35  INFO      matplotlib.font_manager  generated new fontManager
+03:13:36  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-30_arxiv_capability.png
+03:13:36  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-30_github_stars.png
+03:13:36  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-11-30_hf_downloads.png
+03:13:36  INFO      ai-daily-insight  [5/5] Generating Markdown insight post …
+03:13:36  INFO      generate  Sending analysis + trends to LLM (openai/gpt-oss-120b) for Stage-2 generation …
+03:13:36  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+03:13:36  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+03:13:36  INFO      openai._base_client  Retrying request to /chat/completions in 20.000000 seconds
+03:14:02  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+03:14:02  INFO      generate  Blog post written to /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/2026-11-30.md (2949 chars)  (tokens: 4494 prompt + 2299 completion = 6793 total)
+03:14:02  INFO      ai-daily-insight  === Pipeline complete (39.5s) ===
+
+========================================================================
+  PIPELINE SUMMARY — 2026-11-30
+========================================================================
+
+  Total elapsed:       39.5s
+  Blog post:           content/2026-11-30.md (2,949 chars)
+  Log file:            logs/2026-11-30.log
+
+  ── Fetch ─────────────────────────────────────────────────
+  Sources:             13 (9 ok, 4 fail)
+  Articles fetched:    126
+  New (after dedup):   4
+  Fetch time:          5.8s
+
+  Source                       Method  Status Fetched   New   Time
+  ──────────────────────────── ─────── ───── ─────── ───── ──────
+  arXiv cs.AI                  RSS     fail        0     0   0.1s
+  arXiv cs.LG                  RSS     fail        0     0   0.1s
+  arXiv cs.CL                  RSS     fail        0     0   0.0s
+  OpenAI Blog                  RSS     ok         15     0   0.7s
+  Google DeepMind Blog         RSS     ok         15     0   0.1s
+  Google AI Blog               RSS     ok         15     0   0.4s
+  TechCrunch AI                RSS     ok         15     3   0.1s
+  VentureBeat AI               RSS     fail        0     0   0.1s
+  Crunchbase News              RSS     ok         10     0   0.2s
+  Anthropic Blog               scrape  ok         15     0   0.2s
+  Meta AI Blog                 scrape  ok         10     0   1.5s
+  GitHub Trending              scrape  ok         16     0   2.1s
+  HuggingFace Trending         API     ok         15     1   0.1s
+
+  ── LLM Token Usage ───────────────────────────────────────
+  Model:               openai/gpt-oss-120b
+  Stage-1 (analyze):    1,735 prompt +  2,245 completion =   3,980 total
+  Stage-2 (generate):   4,494 prompt +  2,299 completion =   6,793 total
+  Grand total tokens:   10,773
+
+  ── Trend Analysis ────────────────────────────────────────
+  History days:        26
+  Has enough history:  True
+  Trend signals:       6
+  Overall novelty:     0.77
+  New keywords:        AI ethics, Accel, HuggingFace, Rocket startup, Salesforce Ventures, medical AI, privacy, smart bandages, smart contact lenses, wearable AI
+
+========================================================================
+03:14:02  INFO      ai-daily-insight  ========================================================================
+03:14:02  INFO      ai-daily-insight  PIPELINE SUMMARY — 2026-11-30
+03:14:02  INFO      ai-daily-insight  ========================================================================
+03:14:02  INFO      ai-daily-insight  Total elapsed:       39.5s
+03:14:02  INFO      ai-daily-insight  Blog post:           content/2026-11-30.md (2,949 chars)
+03:14:02  INFO      ai-daily-insight  Log file:            logs/2026-11-30.log
+03:14:02  INFO      ai-daily-insight  ── Fetch ─────────────────────────────────────────────────
+03:14:02  INFO      ai-daily-insight  Sources:             13 (9 ok, 4 fail)
+03:14:02  INFO      ai-daily-insight  Articles fetched:    126
+03:14:02  INFO      ai-daily-insight  New (after dedup):   4
+03:14:02  INFO      ai-daily-insight  Fetch time:          5.8s
+03:14:02  INFO      ai-daily-insight  Source                       Method  Status Fetched   New   Time
+03:14:02  INFO      ai-daily-insight  ──────────────────────────── ─────── ───── ─────── ───── ──────
+03:14:02  INFO      ai-daily-insight  arXiv cs.AI                  RSS     fail        0     0   0.1s
+03:14:02  INFO      ai-daily-insight  arXiv cs.LG                  RSS     fail        0     0   0.1s
+03:14:02  INFO      ai-daily-insight  arXiv cs.CL                  RSS     fail        0     0   0.0s
+03:14:02  INFO      ai-daily-insight  OpenAI Blog                  RSS     ok         15     0   0.7s
+03:14:02  INFO      ai-daily-insight  Google DeepMind Blog         RSS     ok         15     0   0.1s
+03:14:02  INFO      ai-daily-insight  Google AI Blog               RSS     ok         15     0   0.4s
+03:14:02  INFO      ai-daily-insight  TechCrunch AI                RSS     ok         15     3   0.1s
+03:14:02  INFO      ai-daily-insight  VentureBeat AI               RSS     fail        0     0   0.1s
+03:14:02  INFO      ai-daily-insight  Crunchbase News              RSS     ok         10     0   0.2s
+03:14:02  INFO      ai-daily-insight  Anthropic Blog               scrape  ok         15     0   0.2s
+03:14:02  INFO      ai-daily-insight  Meta AI Blog                 scrape  ok         10     0   1.5s
+03:14:02  INFO      ai-daily-insight  GitHub Trending              scrape  ok         16     0   2.1s
+03:14:02  INFO      ai-daily-insight  HuggingFace Trending         API     ok         15     1   0.1s
+03:14:02  INFO      ai-daily-insight  ── LLM Token Usage ───────────────────────────────────────
+03:14:02  INFO      ai-daily-insight  Model:               openai/gpt-oss-120b
+03:14:02  INFO      ai-daily-insight  Stage-1 (analyze):    1,735 prompt +  2,245 completion =   3,980 total
+03:14:02  INFO      ai-daily-insight  Stage-2 (generate):   4,494 prompt +  2,299 completion =   6,793 total
+03:14:02  INFO      ai-daily-insight  Grand total tokens:   10,773
+03:14:02  INFO      ai-daily-insight  ── Trend Analysis ────────────────────────────────────────
+03:14:02  INFO      ai-daily-insight  History days:        26
+03:14:02  INFO      ai-daily-insight  Has enough history:  True
+03:14:02  INFO      ai-daily-insight  Trend signals:       6
+03:14:02  INFO      ai-daily-insight  Overall novelty:     0.77
+03:14:02  INFO      ai-daily-insight  New keywords:        AI ethics, Accel, HuggingFace, Rocket startup, Salesforce Ventures, medical AI, privacy, smart bandages, smart contact lenses, wearable AI
+03:14:02  INFO      ai-daily-insight  ========================================================================
