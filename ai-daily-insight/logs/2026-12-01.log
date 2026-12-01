@@ -1,0 +1,157 @@
+10:28:13  INFO      ai-daily-insight  Log file: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/logs/2026-12-01.log
+10:28:13  INFO      ai-daily-insight  === AI Daily Insight Pipeline — 2026-12-01 ===
+10:28:13  INFO      ai-daily-insight  [1/5] Fetching content from all sources …
+10:28:13  INFO      fetch  Fetching RSS: arXiv cs.AI …
+10:28:13  INFO      fetch    → arXiv cs.AI: 10 new item(s)
+10:28:13  INFO      fetch  Fetching RSS: arXiv cs.LG …
+10:28:14  INFO      fetch    → arXiv cs.LG: 10 new item(s)
+10:28:14  INFO      fetch  Fetching RSS: arXiv cs.CL …
+10:28:14  INFO      fetch    → arXiv cs.CL: 10 new item(s)
+10:28:14  INFO      fetch  Fetching RSS: OpenAI Blog …
+10:28:14  INFO      fetch    → OpenAI Blog: 3 new item(s)
+10:28:14  INFO      fetch  Fetching RSS: Google DeepMind Blog …
+10:28:15  INFO      fetch    → Google DeepMind Blog: 0 new item(s)
+10:28:15  INFO      fetch  Fetching RSS: Google AI Blog …
+10:28:15  INFO      fetch    → Google AI Blog: 1 new item(s)
+10:28:15  INFO      fetch  Fetching RSS: TechCrunch AI …
+10:28:15  INFO      fetch    → TechCrunch AI: 10 new item(s)
+10:28:15  INFO      fetch  Fetching RSS: VentureBeat AI …
+10:28:15  INFO      fetch    → VentureBeat AI: 0 new item(s)
+10:28:15  INFO      fetch  Fetching RSS: Crunchbase News …
+10:28:15  INFO      fetch    → Crunchbase News: 1 new item(s)
+10:28:15  INFO      fetch  Fetching Anthropic Blog …
+10:28:16  INFO      fetch    → Anthropic Blog: 0 new item(s)
+10:28:16  INFO      fetch  Fetching Meta AI Blog …
+10:28:18  INFO      fetch    → Meta AI Blog: 0 new item(s)
+10:28:18  INFO      fetch  Fetching GitHub Trending (AI/ML) …
+10:28:20  INFO      fetch    → GitHub Trending: 0 new item(s)
+10:28:20  INFO      fetch  Fetching HuggingFace Trending Models …
+10:28:21  INFO      fetch    → HuggingFace Trending: 4 new item(s)
+10:28:21  INFO      fetch  Total fresh items: 49
+10:28:21  INFO      ai-daily-insight  Collected 49 fresh article(s).
+10:28:21  INFO      ai-daily-insight  Fetching metrics snapshot for insight …
+10:28:22  INFO      metrics  Metrics saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/metrics/2026-12-01.json
+10:28:23  INFO      metrics  Metrics report: arXiv=延续, GitHub=16, HF=20
+10:28:23  INFO      ai-daily-insight  [2/5] Running structural change analysis …
+10:28:23  INFO      analyze  Stage-1: 49 articles → 2 batch(es), 30 per batch, model=openai/gpt-oss-120b
+10:28:23  INFO      analyze  Analyzing batch 1/2 (30 articles) …
+10:28:23  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+10:28:30  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+10:28:30  INFO      analyze  Waiting 65s for TPM buffer before next batch …
+10:29:35  INFO      analyze  Analyzing batch 2/2 (19 articles) …
+10:29:35  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+10:29:39  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+10:29:39  INFO      analyze  Waiting 65s before merge …
+10:30:44  INFO      analyze  Merging 2 batch analyses …
+10:30:44  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+10:30:51  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+10:30:51  INFO      analyze  Stage-1 complete: 资本推波千亿参数模型热潮、监管收紧与供应链风险并行，技术与成本优化同步加速  (tokens: 10492 prompt + 8007 completion = 18499 total)
+10:30:51  INFO      analyze  Core insight: 巨额资本聚焦千亿参数模型与 AI 并购，同时监管收紧与芯片供应链风险上升，驱动行业向更集中化、合规化及成本优化的多模态可解释体系转型。
+10:30:51  INFO      ai-daily-insight  Title: 资本推波千亿参数模型热潮、监管收紧与供应链风险并行，技术与成本优化同步加速
+10:30:51  INFO      ai-daily-insight  Keywords: LLM, RAG, trillion-parameter model, AI rollup, Nvidia chip controls, Anthropic, OpenAI safety, KV co-retrieval, TSI, Riemannian flow, Skill-Venus, cost-aware orchestration, federated learning, AI-driven chemistry, medical imaging AI
+10:30:51  INFO      ai-daily-insight  [3/5] Comparing against historical trends …
+10:30:51  INFO      trend  Loaded 26 historical record(s) (up to 30 days back)
+10:30:51  INFO      trend  Trend report: 8 signal(s) — 基础设施(continuous_trend), 应用层(continuous_trend), 资本信号(continuous_trend), 风险信号(continuous_trend), 基础设施(emerging_topic)
+10:30:51  INFO      trend  Overall novelty: 0.722
+10:30:51  INFO      trend  History saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/history/2026-12-01.json
+10:30:51  INFO      ai-daily-insight  [4/5] Generating trend charts …
+10:30:52  INFO      matplotlib.font_manager  Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+10:30:52  INFO      matplotlib.font_manager  generated new fontManager
+10:30:54  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-12-01_arxiv_capability.png
+10:30:54  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-12-01_github_stars.png
+10:30:54  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2026-12-01_hf_downloads.png
+10:30:54  INFO      ai-daily-insight  [5/5] Generating Markdown insight post …
+10:30:54  INFO      generate  Sending analysis + trends to LLM (openai/gpt-oss-120b) for Stage-2 generation …
+10:30:54  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+10:30:54  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+10:30:54  INFO      openai._base_client  Retrying request to /chat/completions in 15.000000 seconds
+10:31:09  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+10:31:09  INFO      openai._base_client  Retrying request to /chat/completions in 21.000000 seconds
+10:31:35  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+10:31:35  INFO      generate  Blog post written to /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/2026-12-01.md (3550 chars)  (tokens: 4310 prompt + 2317 completion = 6627 total)
+10:31:35  INFO      ai-daily-insight  === Pipeline complete (202.4s) ===
+
+========================================================================
+  PIPELINE SUMMARY — 2026-12-01
+========================================================================
+
+  Total elapsed:       202.4s
+  Blog post:           content/2026-12-01.md (3,550 chars)
+  Log file:            logs/2026-12-01.log
+
+  ── Fetch ─────────────────────────────────────────────────
+  Sources:             13 (12 ok, 1 fail)
+  Articles fetched:    171
+  New (after dedup):   49
+  Fetch time:          7.8s
+
+  Source                       Method  Status Fetched   New   Time
+  ──────────────────────────── ─────── ───── ─────── ───── ──────
+  arXiv cs.AI                  RSS     ok         15    10   0.5s
+  arXiv cs.LG                  RSS     ok         15    10   0.4s
+  arXiv cs.CL                  RSS     ok         15    10   0.2s
+  OpenAI Blog                  RSS     ok         15     3   0.5s
+  Google DeepMind Blog         RSS     ok         15     0   0.2s
+  Google AI Blog               RSS     ok         15     1   0.4s
+  TechCrunch AI                RSS     ok         15    10   0.1s
+  VentureBeat AI               RSS     fail        0     0   0.1s
+  Crunchbase News              RSS     ok         10     1   0.1s
+  Anthropic Blog               scrape  ok         15     0   0.2s
+  Meta AI Blog                 scrape  ok         10     0   3.0s
+  GitHub Trending              scrape  ok         16     0   2.0s
+  HuggingFace Trending         API     ok         15     4   0.1s
+
+  ── LLM Token Usage ───────────────────────────────────────
+  Model:               openai/gpt-oss-120b
+  Stage-1 (analyze):   10,492 prompt +  8,007 completion =  18,499 total
+  Stage-2 (generate):   4,310 prompt +  2,317 completion =   6,627 total
+  Grand total tokens:   25,126
+
+  ── Trend Analysis ────────────────────────────────────────
+  History days:        26
+  Has enough history:  True
+  Trend signals:       8
+  Overall novelty:     0.722
+  New keywords:        AI rollup, AI-driven chemistry, KV co-retrieval, Nvidia chip controls, OpenAI safety, Riemannian flow, Skill-Venus, TSI, cost-aware orchestration, federated learning
+  Rising keywords:     Anthropic
+
+========================================================================
+10:31:35  INFO      ai-daily-insight  ========================================================================
+10:31:35  INFO      ai-daily-insight  PIPELINE SUMMARY — 2026-12-01
+10:31:35  INFO      ai-daily-insight  ========================================================================
+10:31:35  INFO      ai-daily-insight  Total elapsed:       202.4s
+10:31:35  INFO      ai-daily-insight  Blog post:           content/2026-12-01.md (3,550 chars)
+10:31:35  INFO      ai-daily-insight  Log file:            logs/2026-12-01.log
+10:31:35  INFO      ai-daily-insight  ── Fetch ─────────────────────────────────────────────────
+10:31:35  INFO      ai-daily-insight  Sources:             13 (12 ok, 1 fail)
+10:31:35  INFO      ai-daily-insight  Articles fetched:    171
+10:31:35  INFO      ai-daily-insight  New (after dedup):   49
+10:31:35  INFO      ai-daily-insight  Fetch time:          7.8s
+10:31:35  INFO      ai-daily-insight  Source                       Method  Status Fetched   New   Time
+10:31:35  INFO      ai-daily-insight  ──────────────────────────── ─────── ───── ─────── ───── ──────
+10:31:35  INFO      ai-daily-insight  arXiv cs.AI                  RSS     ok         15    10   0.5s
+10:31:35  INFO      ai-daily-insight  arXiv cs.LG                  RSS     ok         15    10   0.4s
+10:31:35  INFO      ai-daily-insight  arXiv cs.CL                  RSS     ok         15    10   0.2s
+10:31:35  INFO      ai-daily-insight  OpenAI Blog                  RSS     ok         15     3   0.5s
+10:31:35  INFO      ai-daily-insight  Google DeepMind Blog         RSS     ok         15     0   0.2s
+10:31:35  INFO      ai-daily-insight  Google AI Blog               RSS     ok         15     1   0.4s
+10:31:35  INFO      ai-daily-insight  TechCrunch AI                RSS     ok         15    10   0.1s
+10:31:35  INFO      ai-daily-insight  VentureBeat AI               RSS     fail        0     0   0.1s
+10:31:35  INFO      ai-daily-insight  Crunchbase News              RSS     ok         10     1   0.1s
+10:31:35  INFO      ai-daily-insight  Anthropic Blog               scrape  ok         15     0   0.2s
+10:31:35  INFO      ai-daily-insight  Meta AI Blog                 scrape  ok         10     0   3.0s
+10:31:35  INFO      ai-daily-insight  GitHub Trending              scrape  ok         16     0   2.0s
+10:31:35  INFO      ai-daily-insight  HuggingFace Trending         API     ok         15     4   0.1s
+10:31:35  INFO      ai-daily-insight  ── LLM Token Usage ───────────────────────────────────────
+10:31:35  INFO      ai-daily-insight  Model:               openai/gpt-oss-120b
+10:31:35  INFO      ai-daily-insight  Stage-1 (analyze):   10,492 prompt +  8,007 completion =  18,499 total
+10:31:35  INFO      ai-daily-insight  Stage-2 (generate):   4,310 prompt +  2,317 completion =   6,627 total
+10:31:35  INFO      ai-daily-insight  Grand total tokens:   25,126
+10:31:35  INFO      ai-daily-insight  ── Trend Analysis ────────────────────────────────────────
+10:31:35  INFO      ai-daily-insight  History days:        26
+10:31:35  INFO      ai-daily-insight  Has enough history:  True
+10:31:35  INFO      ai-daily-insight  Trend signals:       8
+10:31:35  INFO      ai-daily-insight  Overall novelty:     0.722
+10:31:35  INFO      ai-daily-insight  New keywords:        AI rollup, AI-driven chemistry, KV co-retrieval, Nvidia chip controls, OpenAI safety, Riemannian flow, Skill-Venus, TSI, cost-aware orchestration, federated learning
+10:31:35  INFO      ai-daily-insight  Rising keywords:     Anthropic
+10:31:35  INFO      ai-daily-insight  ========================================================================
