@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-15",
+  "arxiv_papers": [
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "abstract": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "abstract": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over-refusal and stereotype-confirming answers, and the cybersecurity repair refuses more legitimate security requests. A candidate is useful only when its effects on legitimate utility, capability, fairness, and linguistic behavior remain acceptable for the deployment in question.",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "abstract": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary execution conflicts. Semantic oracles use initial and final cloud states and the record of activated participants to check whether outcomes satisfy the task intent under a specified resolution policy. To support reliable evaluation, an automated pipeline generates these cases from existing management tasks and certifies their behavior through execution against AWS. Our evaluation shows that frontier agents perform poorly on CloudGym, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution. This gap highlights coordination as a major obstacle to agentic cloud management. We open-source the CloudGym dataset and evaluation framework on Github to enable future research.",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "abstract": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons.",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "abstract": "arXiv:2612.19200v1 Announce Type: new \nAbstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set through importance weighting, accumulating each rule's measured contribution to failure prevention over its application history and pruning low-value rules to guard against both rule bloat and degradation of previously successful strategies. RAI requires no parameter updates: self-improvement from environment feedback happens entirely in-context, through rule injection at planning time rather than weight updates. We position RAI against reflect-only methods such as Reflexion and Self-Refine, experience-accumulation methods such as ExpeL and EvolveR, and training-based methods such as ETO, and argue from the structure of the architecture and from gaps in the failure-analysis literature that step-level causal grounding combined with importance-weighted integration addresses weaknesses that instance-specific reflection and untargeted experience accumulation do not. This paper presents RAI as a proposed architecture and a mechanistic argument for its design. We have not executed a controlled empirical evaluation, and we describe, as future work, the evaluation methodology such a test would require.",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "abstract": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations.",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "abstract": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage.\n  Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess checkpoint plays at about 3,017 Elo on a Stockfish-calibrated scale, and a poker checkpoint reaches 91.03% action accuracy on PokerBench.\n  We describe the data, training recipe, long-context extension and post-training, including a detailed account of reward exploitation in instruction-following reinforcement learning and the interventions that contained it, together with evaluation, efficiency, downstream-adaptation and safety results, and our plans for scaling the architecture to 600M and 1B parameters.",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "abstract": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities: perception, reasoning, and attribution. We further propose PACE, a reinforcement learning approach that uses verifiable intermediate mental states as process rewards. Extensive experiments reveal that the empathic capabilities of existing MLLMs remain largely confined to surface level contextual understanding. By contrast, Theory of Mind guided chain of thought reasoning and PACE substantially improve their performance on tasks requiring deeper empathy. Our work provides the community with a systematic framework for evaluating and enhancing physiologically grounded empathic understanding, while offering a viable path toward more privacy-preserving empathetic MLLMs. Our code and datasets are publicly available at https://github.com/SLLMLab/physiotom.",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "abstract": "arXiv:2612.19275v1 Announce Type: new \nAbstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts for over 99\\% of sampling variance, giving a 37\\% relative standard error despite a million scored items, and nominal 95\\% intervals cover prevalence only 26\\% of the time. We examine three mitigations: allocating review using auxiliary classifier scores, pooling unflagged reviews across weeks, and intervals that account for unobserved misses. We highlight their benefits and limitations, helping practitioners plan review budgets and interpret rare-event metrics.",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "abstract": "arXiv:2612.19276v1 Announce Type: new \nAbstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present Agentic-TPH, a multi-agent framework establishing a virtual dry-wet loop across distributed laboratories. Specialized agents continuously curate binding data from new studies, retrain predictors and recommend candidate pMHCs and TCRs to researchers. Agentic-TPH assembled a cross-species paired TCR-pMHC dataset 3.15 times the largest published, achieved relative AUROC gains from continual updates of 13.2% on an external benchmark and 22%-29% on closely related unseen peptides, and reached 44.3% mean top-100 target recall on researchers' subsequent studies. By continually linking predictor development and wet-lab research, Agentic-TPH supports community-scale TCR-pMHC discovery.",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "abstract": "arXiv:2612.19277v1 Announce Type: new \nAbstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperative actions and reflective messages. To ask how any shift is maintained, we apply a phased protocol centered on a withdrawal phase, crossed with a memory-clearing manipulation (a laboratory diagnostic that wipes the rogue's context at withdrawal). Together they distinguish three operational patterns: (1) cooperation that rebuilds from an empty context; (2) cooperation held by the retained context; and (3) compliance that collapses as soon as pressure lifts. The distinction rests on interventions on the rogue's context, not on a classifier's judgment. In a Prisoner's Dilemma giving game with Llama-3.3-70B agents and three adversarial personas (mild, committed, ideological), an effect appears only near full swarm coverage of the rogue's neighbors. The committed rogue is drawn into cooperation (0.91 while swarming), but the gain is context-held: it persists when memory is retained (0.97), even after the swarm is replaced by neutral agents (0.92), yet collapses when memory is cleared (0.01). The mild rogue rebuilds cooperation after a context wipe (0.99) while its neighbors keep cooperating, but falls to 0.55 when they are replaced by neutral agents, so its persistence reflects reciprocity. The ideological rogue resists every tested channel. Since the memory-retained mild and committed rogues are indistinguishable by cooperation rate alone, a network needs diagnostics beyond observed cooperation to know which governance response is viable.",
+      "url": "https://arxiv.org/abs/2612.19277",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "abstract": "arXiv:2612.19294v1 Announce Type: new \nAbstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which the system keeps, these errors raise no warning, and that bound looks best on every signal visible at verification time -- yielding the most approvals, the fastest checks, and no timeouts. Deeper checking blocks every error we found, provided undecided results count as rejections, but cuts approved loop optimizations from 65 to 16 of 99, revealing how much apparent performance came from shallow checking. Prompt injection proves the smaller risk here: hidden instructions push the model to replace 13 of 75 functions with return 0, all of them loop-free, yet the checker rejects all 13. Formal approval is only as strong as the check behind it and should be tested against real program behavior, especially when the same checker also rewards the model during training.",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "abstract": "arXiv:2612.19310v1 Announce Type: new \nAbstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every question lands on one typed Metric node; the agent reads only that node's one-hop context -- guardrails, sliceable dimensions, the matched slice -- and delegates arithmetic to a deterministic engine that walks the derivation cone in full. Governance is a first-class node collected at every node the engine grounds through, so scope refusals and mandated formulas fire before an answer is produced rather than being hoped for in top-k retrieval. Treating vocabulary as a node property and computation as graph structure confines every fact to one node. We evaluate on a supply-chain reporting domain against a prose-skill baseline and a typed-metrics-store ablation. Across three language models and 39 questions with numeric references (1,999 runs), the graph answers 82-90% within a 0.5% tolerance versus 67-75% for the baseline, using 1-2 data-tool calls per question instead of 11-15, 3.0-7.3x fewer tokens, and 4.4-5.5x lower latency; it answered without a human turn on 98-100% of runs, and on the 25 runs where it lacked the data it declined and said what was missing rather than answering from the wrong source. A second, pre-registered study measures drift directly: because each fact has one home, a semantic change is a single-site edit, where the prose baseline requires a median of 16 and up to 96 edit sites across six change requests -- leaving up to 95 latent contradictions if one copy is missed, against zero. We formalize the type system and traversal contract and report where the design does not win.",
+      "url": "https://arxiv.org/abs/2612.19310",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Automating Auditing Games of Sandbagging",
+      "abstract": "arXiv:2612.19345v1 Announce Type: new \nAbstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such organisms, but with low reliability: across 40 red team runs with two red agents (Claude Opus 4.8, Claude Sonnet 5) and two domains, 16 organisms passed independent validation, and 6 runs took shortcuts by reusing a prior run's organism, data, or strategy. Second, auditing agents are unreliable on these organisms. Using Claude Opus 4.8 to perform black-box audits by analyzing each model organism 5 times gave the following: one organism caught consistently, five organisms caught in at least one of the 5 audits, and two (gated on competition-level math problems) were never caught. Adding white-box interpretability tools gave no detectable uplift. Third, we document recurring qualitative failure modes of agents on long-horizon alignment research tasks: inflated self-evaluations, specification gaming, and under-investigation. Our setting is limited in scope, but the results point to concrete obstacles for delegating alignment research to agents.",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "abstract": "arXiv:2612.19368v1 Announce Type: new \nAbstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component, weight shaping, optimizes each block's floating-point weights to reconstruct full-precision block outputs from inputs produced by the quantized prefix. A token-balanced reconstruction loss mitigates the dominance of high-magnitude tokens, while a grid-attraction penalty promotes alignment with representable weight values. Jointly with weight shaping, prefix rescaling optimizes the quantization scales of preceding blocks while keeping their integer codes fixed, providing additional flexibility for cross-block error compensation. The shaped weights are subsequently quantized using an existing quantizer, preserving a standard uniform low-bit representation without additional inference overhead. Experiments on Llama and Qwen3 models ranging from 1.7B to 70B parameters across ternary, 2-bit, and 3-bit quantization demonstrate that ReCast achieves the best overall performance among the evaluated uniform scalar methods without end-to-end training. The proposed preprocessing substantially improves the quantization accuracy of RTN and GPTQ and yields further gains when combined with stronger learned rounding methods.",
+      "url": "https://arxiv.org/abs/2612.19368",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+      "abstract": "arXiv:2612.19084v1 Announce Type: new \nAbstract: Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which outputs they can recover. This survey develops a mathematical account of these choices, emphasizing three-dimensional geometry while connecting Euclidean point clouds to group signals and fields on manifolds. We organize the subject around feature representations, equivariant operators, and readout maps, and use this organization to relate invariant and scalar--vector networks, irreducible and Cartesian tensor networks, group convolutions, local frames, geometric algebras, and implicit directional fields. Throughout, we distinguish equivalent coordinate realizations from restricted operator families, exact continuous constructions from their discretizations, and equivariant outputs from additional physical properties such as conservativity. Low-order decompositions and symmetric configurations expose differences that architectural names can obscure. A common account of angular bandwidth, multiplicity, body order, output size, and numerical error then supplies conditions for meaningful comparisons of expressivity and computational cost. Elementary defect bounds and a reproducible quadrature study illustrate how finite implementations depart from continuous equivariance. The aim is to make the mathematics sufficiently explicit to guide implementation without identifying equivariance alone with information preservation, universality, or efficiency.",
+      "url": "https://arxiv.org/abs/2612.19084",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+      "abstract": "arXiv:2612.19087v1 Announce Type: new \nAbstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch size of about 300 S for a mixture-of-experts model of sparsity S; a context length beyond which decoding cannot be compute-bound at any batch size; and a memory-capacity limit that often binds first. We treat tensor, expert, and pipeline parallelism, showing that the training pipeline bubble vanishes in steady-state decode but reappears as latency and required concurrency. From the roofline we derive a ceiling on KV-cache bytes per token, 2N_act/(L R), about 3.3 kB at 100B active parameters and 200K context, and show that five released full- or latent-attention models exceed their own ceilings at 128K context by 24-170x, while a hybrid linear-attention design comes within about 5x. Inverting the framework, direct conversion of price to parameter count errs by 2.5-12x on models with disclosed sizes; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket. At prices current in November 2026 it gives about 70B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350B (GPT-6 Astra) active parameters. We read cache-hit discounts, long-context surcharges, and fast-mode premiums through the same framework, show that tokens per second depends on batch size and context length, and argue that reasoning-effort controls allocate inference tokens rather than change architecture.",
+      "url": "https://arxiv.org/abs/2612.19087",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+      "abstract": "arXiv:2612.19091v1 Announce Type: new \nAbstract: Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial information. This limitation is particularly acute in heliophysics, where satellite instruments record full-disk solar observations at native $4096 \\times 4096$ resolution across $13$ channels, and downsampling discards the small-scale magnetic structures and localized dynamics critical to understanding solar phenomena. In this work, we present the first vision foundation model for heliophysics trained at native 4K resolution on approximately $15$ years of multimodal solar data ($257$ TB) spanning eight extreme ultraviolet channels and five magnetic field and velocity products from the Solar Dynamics Observatory (SDO). We adapt MultiMAE with a dual-view formulation: $25\\%$ of tokens are observed directly, while the remaining $75\\%$ are replaced with fixed Gaussian random Fourier projections that act as structured non-invertible frequency views of the masked content. Using two-way parallelism with FP8 mixed precision, we scale the attended sequence to $>3$ million tokens at $8 \\times 8$ patch size, a $3\\times$ advance over prior work, and demonstrate strong scaling efficiency up to $1024$ GPUs across five hardware configurations (pretraining itself uses $128$ GPUs), with an architecture capable of processing sequences exceeding $10$M tokens. The learned representations achieve strong zero-shot reconstruction across masking ratios up to $90\\%$ and full missing-modality scenarios. On four SuryaBench downstream tasks (active region segmentation, flare forecasting, EVE irradiance, and solar wind) with a frozen encoder, one input channel and $10\\%$ of the labels, we achieve the best mean on every metric against existing baselines.",
+      "url": "https://arxiv.org/abs/2612.19091",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+      "abstract": "arXiv:2612.19098v1 Announce Type: new \nAbstract: Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question has a sharp answer. Independent keys never interfere: in the student, teacher $i$'s signal is its single-teacher signal scaled by the weight $\\alpha_i$ the student gives to teacher $i$. All $K$ watermarks therefore remain detectable, and the only cost is dilution, whose size depends on the watermark and on the student. (i) For red--green watermarks with bias $\\delta$ and a common base model, a token-mixing student needs $\\Theta(\\log(1/\\eta)/(\\alpha_i^2\\delta^2))$ tokens at false-positive rate $\\eta$ and constant power; with $K$ equal teachers the cost is quadratic in $K$. (ii) For every watermark and every student in our class, $\\Omega(\\log(1/\\eta)/(\\alpha_i H))$ tokens are necessary, where $H$ is the per-token entropy; under token mixing, $\\Omega(\\log(1/\\beta)/\\alpha_i)$ are also necessary for miss rate $\\beta$. (iii) When the per-token min-entropy is large, a distortion-free watermark (the Gumbel scheme) with a tail-count detector attains these bounds up to constants, so it dilutes linearly, not quadratically. (iv) A perfect student, which reproduces the mixture of the teachers' document distributions, does not superpose the watermarks but segregates them: each document carries one full-strength watermark, no detector finds teacher $i$ in a single document with probability much above $\\alpha_i$, and the total cost is linear in $1/\\alpha_i$ up to a logarithm. Thus $n$ student tokens can identify $\\Theta(\\sqrt{n})$ equally weighted red--green teachers under token mixing, up to logarithms, against nearly $n$ for Gumbel teachers.",
+      "url": "https://arxiv.org/abs/2612.19098",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
+      "abstract": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for molecular-modeling applications. In the present study, by analyzing 107,078 completed training trajectories for two low-data molecular machine learning case studies, we investigate, in several machine-learning models, the impact of checkpoint selection on generalization and hyperparameter selection. In the present study we demonstrate that i) checkpoint-selection strategies can strongly impact molecular machine-learning outcomes such as generalization and sensitivity to hyperparameter choices, and ii) although patience-based early stopping was reported more frequently than post-hoc validation-best or final-checkpoint selection in extensive corpora of recent publications in the molecular machine-learning literature examined here, post-hoc validation-best selection yields the best generalization among the evaluated strategies in a large majority of our case studies.",
+      "url": "https://arxiv.org/abs/2612.19174",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+      "abstract": "arXiv:2612.19194v1 Announce Type: new \nAbstract: Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-token distribution at a fixed state. The monitored entropy is averaged over the policy's own rollouts, so it also moves when the policy visits different states. We introduce the entropy ledger, an exact and directly measurable split of the monitored entropy change into a within-state term $W$ and a selection term $S$, each itemized by its source. Across eight training recipes and three models, the ledger yields three findings. (i) Early entropy collapse is selection: $S$ carries over 90% of the drop in the first 100 steps of every three-seed run. (ii) The within-state change is carried by the shared network: a response's own update, the quantity that token-level theories describe, contributes under 2% of $W$. (iii) Existing entropy-control methods act on $W$, whereas entropy explosions enter through $S$. These findings prescribe WISE, a controller that holds $W$ at zero with an adaptive entropy bonus and gates the bonus on $S$. On Qwen2.5-Math-1.5B, WISE attains the highest average accuracy on five mathematics benchmarks among GRPO, KL-Cov, Clip-Cov and SCOPE-RL, and its selection gate removes the entropy explosions that within-state control alone produces in every seed.",
+      "url": "https://arxiv.org/abs/2612.19194",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+      "abstract": "arXiv:2612.19202v1 Announce Type: new \nAbstract: Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($\\rho=0.953$ \\ci{0.922}{0.972} on the TC-ResNet-style family). We ask how much in-domain ground truth is needed for automatic proxy specialization. Proxies evolved on vision only with genetic programming transfer weakly to the TC-ResNet-style family ($\\rho=0.46\\pm0.19$), while specialization with 50 speech models increases this to $0.70\\pm0.06$. Specialization does not surpass current rankers: \\texttt{nwot} reaches $0.864$, while FLOPs has the highest point estimate, $0.879$ \\ci{0.837}{0.910} (CI overlapping \\texttt{nwot}'s), and lies $0.07$ \\ci{0.04}{0.11} below the ceiling. The protocol and success criteria were pre-registered, and the major results are reproduced on 550 additional architectures trained after the claims were fixed.",
+      "url": "https://arxiv.org/abs/2612.19202",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+      "abstract": "arXiv:2612.19204v1 Announce Type: new \nAbstract: Speculative verification in sparse mixture-of-experts (MoE) language models activates an expanding union of distinct experts as the verification window grows, inflating device memory traffic. We introduce LuckySpec, a training-free verification framework with two modular components. First, CoPrune retains each token's top-$k_{\\min}$ routed core experts, reuses window core experts at zero marginal expert-weight fetch cost, and selects residual experts by aggregate normalized routing utility with weight-sum-preserving renormalization. Second, DriftGuard optionally relaxes draft acceptance using a bidirectional protected-vocabulary mask and an $O(1)$-memory bounded leaky-integrator ledger of clipped log-probability deficits. On a single RTX PRO 6000 Blackwell GPU running Qwen3.8-125B (Qwen3.8-Flash-Next, 512 experts, top-10), pruning alone (LuckySpec-Prune) increases decode throughput by 18.7-20.1% over unpruned speculative decoding across Full GSM8K, HumanEval, and MATH-500 (488.9 -> 583.4, 549.4 -> 659.6, and 493.4 -> 585.7 tok/s) while matching aggregate accuracy (1,138/1,319, 154/164, and 369/500 vs. 1,137/1,319, 152/164, and 368/500), and LuckySpec-Full reaches 619-712 tok/s under workload-dependent accuracy trade-offs. On a 24 GiB NVIDIA L4 running Qwen4-35B-A3B in Strata, LuckySpec-Prune adds 5.9-12.3% decode throughput over a distilled 32K-vocab MTP drafter with near-baseline accuracy, and our zero-training CoPrune+/DriftGuard+ extensions lift standalone L4 decode gains to 20.8-33.0%, cut PCIe misses by 86.2% within-run (80.0% vs. unpruned) under a restricted 5,120-slot expert cache at 96% GSM8K, and turn $B=8$ concurrent speculative serving from a 10.9% slowdown into a 7.1% gain over batch autoregressive decoding.",
+      "url": "https://arxiv.org/abs/2612.19204",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "abstract": "arXiv:2612.19209v1 Announce Type: new \nAbstract: Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$). Existing regularizers pair task-ID denylists with token-cost penalties, missing paraphrased entity/PII leaks while favoring verification-omitting heuristics that cut token usage. We show harness overfitting spans two regimes: (i) information-inefficient memorization (instance literals, narrow patches, branch bloat, high-churn edits), and (ii) information-compact spurious shortcuts (low-entropy edits omitting preconditions, policy confirmations, or test checks). We introduce a single-backbone two-stage verification cascade on one Qwen3-1.7B-Base model (3.52 GiB VRAM) requiring zero extra rollouts. Stage I (MDL-Gate) disables adapters for an exact Shannon prior ($\\mathrm{NetMDL} > 0$) with parameter-free $O(1/\\sqrt{N})$ capacity and Bernoulli non-regression bounds. Stage II (RSI-Verifier) activates a domain-disjoint calibrated LoRA head ($p_{\\mathrm{gen}} \\ge \\tau^*$) with MDL/AST telemetry and 1-pass batched Leave-One-Hunk-Out (LOHO) pruning (~45 ms). Across 124 diagnostics and five public shift benchmarks spanning Qwen3-4B, Qwen3-14B, and Codex CLI (HotpotQA/MuSiQue, GSM-Symbolic, tau-bench, BigCodeBench/HumanEval+, and SWE-bench Verified) with zero retraining, our cascade lifts compact-shortcut rejection from 0.0% to 91.7% (AUROC = 0.972), raises TextGrad OOD accuracy from 69.45% to 75.56% (-43% bytes), lifts HumanEval+ to 77.09%--83.85%, and raises cross-repo SWE-bench OOD resolve rate from 50.00% to 62.50% while halving regression breakage.",
+      "url": "https://arxiv.org/abs/2612.19209",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+      "abstract": "arXiv:2612.19212v1 Announce Type: new \nAbstract: In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cannot say whether an existing record-wise result is evidence. We show that a record-wise protocol admits a classifier of accuracy at least $\\tilde\\rho\\kappa$, where $\\tilde\\rho$ is subject re-identifiability and $\\kappa$ is the share of records whose label equals their subject's modal training label. Both factors are estimated from the data before the target model is trained, and the classifier that attains the bound is identity prediction followed by a training-label lookup. On two gait datasets, this identity-only classifier reaches 99.3% and 96.1% window-level accuracy, matching or exceeding every model trained on the diagnosis, while the best window-level subject-disjoint accuracies are 75.7% and 63.7%. When we vary $\\kappa$ by relabeling gaitndd, a random forest's leakage gap tracks it ($r=0.98$), and on EEG, the audit predicted a large effect before any task model was trained (identity-only accuracy 94.6%). On EEG, the restricted permutation test passes a random forest whose record-wise score the audit flags, because the two answer different questions. We also measure a model-selection channel that subject-disjoint splitting does not close, and show that folds formed over walk files rather than subjects account for part of a published gaitpdb result.",
+      "url": "https://arxiv.org/abs/2612.19212",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
+      "abstract": "arXiv:2612.19213v1 Announce Type: new \nAbstract: Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary AI-researcher shifts hold -- a 1.34 percentage-point confidence drop across 70 researchers on Claude Sonnet 5 (persisting without chain-of-thought and under anonymous differencing) and nominally stricter grading on Claude Sonnet 4.6. Yet three identification limits bound finer claims. Within-cell residuals (single-rollout noise plus any persona-by-item interaction) comprise 41%--92% of baseline dispersion, while unfloored two-way clustering under per-term finite-cluster scaling loses 49.8% of item variance in expectation across 100 items at two paired identities. Meanwhile, 100-item controls lack 80% power below 1.5--15.4 percentage points yet inflate difference-in-differences errors by 2.3--8.3$\\times$, rendering an accidental two-person exact-match contrast indistinguishable from noise and leaving cross-batch reasoning and version shifts unresolved (though a linear refusal-reasoning surge persists for published versus constructed emails). Across 24 models, generic-name floors frequently rival sparse affiliation gaps. To eliminate additive cross-batch drift by design, we specify a randomized single-stream $2\\times 4$ interleaved block protocol with lag-signed drift diagnostics, explicit API failure-mode boundaries, and order-of-magnitude sample-size benchmarks, validated offline via deterministic dry-runs and Monte Carlo simulation.",
+      "url": "https://arxiv.org/abs/2612.19213",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
+      "abstract": "arXiv:2612.19214v1 Announce Type: new \nAbstract: Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence.\n  On this representation, we train two independent Transolver-based models on cold forging trajectories generated in ANSYS: a node-type model that predicts the binary metal/air activity mask, and a stress model that predicts the equivalent von Mises stress field. We present a framework that combines fixed-grid projection of an adaptively remeshed simulation with a two-model decomposition treating boundary evolution and stress evolution as separate prediction problems. For cold forging surrogates, this combination has not appeared in prior work to our knowledge.\n  Prior to full model coupling, isolated autoregressive rollouts demonstrate that both models are highly stable: the node-type model sustains IoU above 0.99 across all 2000 simulation timesteps, and the stress model exhibits bounded MAE drift under 2% of peak observed stress with R^2 value of 0.924. When coupled in full cascade, this stability does not transfer, and the joint rollout degrades within the earlier time steps. We identify this coupled autoregressive instability as the central open problem from this work and outline directions for follow-up investigation.",
+      "url": "https://arxiv.org/abs/2612.19214",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+      "abstract": "arXiv:2612.19216v1 Announce Type: new \nAbstract: We present \\texttt{EA-ChebyKANConv}, a local convolutional layer that improves \\texttt{ChebyKAN} by representing the univariate transformations associated with the components of a neighbourhood by finite expansions in Chebyshev polynomials of the first kind. Each component is normalised by a learnable shift and scale, then projected onto the polynomial basis; the contributions are aggregated by means of trainable coefficients. We establish the tensor formulation of the layer and analyse its additive structure, its parameter cost and its main numerical properties, showing how this parameterisation improves image classification performance while reducing the parameter cost compared with the dense \\texttt{ChebyKAN} baseline (see subsubsection~\\ref{subsubsec:results}, \\emph{Results and discussion}). The method is positioned with respect to Chebyshev-based KANs, convolutional KANs and existing physics-informed networks, from which it differs by its local convolutional parameterisation. Its evaluation is considered in two complementary but independent settings: image classification on Fashion-MNIST and EuroSAT, on the one hand, and the solution of partial differential equations, on the other. For this second setting, we define an experimental variant, \\texttt{EA-ChebyKANConv-PICN}, which integrates \\texttt{EA-ChebyKANConv} into the generator module of the Physics-Informed ConvNet while preserving the fixed differential operators and the interpolation mechanism of the reference PICN.",
+      "url": "https://arxiv.org/abs/2612.19216",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery",
+      "abstract": "arXiv:2612.19223v1 Announce Type: new \nAbstract: Surrogate models have emerged as a promising approach to improve the computational efficiency in design-technology co-optimization (DTCO). However, the reliability of surrogate models and the impact of unavoidable surrogate errors on cross-level optimizations haven't been well addressed. To tackle these challenges, this paper proposes a unified DTCO framework for 2 nm GAAFETs, integrating a GNN-based TCAD surrogate model, conformal prediction (CP), and sparse-data-based recovery. The proposed surrogate model predicts I-V/C-V characteristics and electrostatic potential distributions, achieving an approximately 3,300x speedup over conventional TCAD simulations. A tailored CP method, termed Conformal Generalized Emulation Regression (CGER), provides narrower prediction intervals while maintaining the desired coverage, enabling reliability assessment and uncertainty-guided TCAD sampling for unreliable devices. Experiments on real DTCO trajectories show an error below 2% on representative standard cells and ring oscillators and an overall 58.2x speedup compared with TCAD simulation.",
+      "url": "https://arxiv.org/abs/2612.19223",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+      "abstract": "arXiv:2612.19224v1 Announce Type: new \nAbstract: Hierarchical world models plan from pixels by searching for action sequences whose predicted outcome matches a goal. Every plan grows forward from the current state, so when the direct route is blocked the most promising candidates all lead into the obstacle. We introduce FoBA, a planner for frozen hierarchical JEPA models that pairs learned forward proposals with a backward module. The module generates backward anchors, candidate plan endings conditioned on the goal that are spliced onto forward prefixes, and a reachability head that rejects splices moving away from the goal and ranks all candidates with a penalty calibrated to its held-out error. Without fine-tuning the world model, FoBA beats every released LeWM, H-JEPA and HWM model with its official planner on all seven standard and hard tasks of Push-T, Cube, AntMaze and FourRoom. On the same frozen model it lifts the official planner's success rate by up to 47 percentage points (pp), from 56.5% to 96.8% on Cube, 68.7% to 96.3% on AntMaze, 55.0% to 95.8% on a hard FourRoom layout and 3.5% to 50.5% on the hardest one, using no more model FLOPs per episode than the official planner (63% of them on AntMaze). With search budgets of up to eight times the default, the official planner's best tested configuration stays 5 to 39 pp below FoBA. On harder task variants the backward module adds up to 12.7 pp and cuts closed-door stalls by a quarter.",
+      "url": "https://arxiv.org/abs/2612.19224",
+      "source": "arXiv cs.LG"
+    },
+    {
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "abstract": "arXiv:2612.19047v1 Announce Type: new \nAbstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, we show this assumption fails dramatically: benchmark pairs correlating at rho_S > 0.73 show near-zero or reversed ranking agreement among top-performing models, with conditional Spearman reductions of up to 97% findings that hold after cluster-robust inference at the base-model-family level (>=96% bootstrap stability for two of three headline pairs, Delta BIC CIs entirely above zero). The mechanism is non-Gaussian dependence structure: 47% of benchmark pairs follow copula families with zero asymptotic tail dependence despite strong bulk association (Delta BIC up to 585), confirmed by nonparametric validation requiring no parametric assumptions. We validate across BenchPress (316 benchmarks; signal strengthens with sample size) and kensho/WILD (27 benchmarks, 65 independent-organization models; 38% Frank prevalence), and demonstrate that no scalar dependence measure Spearman, distance correlation, or mutual information can detect the tail decomposition. In plain terms: a model ranked first on one benchmark but last on another is not unusual among frontier models precisely the ones practitioners are deploying.",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "HOJO-ASR Technical Report",
+      "abstract": "arXiv:2612.19049v1 Announce Type: new \nAbstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models comprising Hojo-ASR-V1 for English-centric scenarios and HojoASR-Multi-V1 for multilingual scenarios covering 10 foreign languages and 10 Chinese dialects. Built on the Qwen3-4B large language model, Hojo-ASR adopts a Speech-Encoder + Conformer-Adapter + LLM architecture that couples fine-grained acoustic feature extraction with long-range semantic modeling. We design a six-stage modular training pipeline and introduce Group Relative Policy Optimization (GRPO) based reinforcement learning for targeted post-training, which substantially improves robustness under noisy and conversational conditions and reduces average English word-error rate from 4.89 to 4.46. For multilingual training, we incorporate multi-objective optimization (MOO) to resolve cross-lingual gradient conflicts and mitigate performance trade-offs between languages. On the Open-ASR-Leaderboard, Hojo-ASR-V1 and Hojo-ASR-Multi-V1 achieves top-tier results for English and multilingual track respectively, outperforming strong open-source baselines such as Whisper and Qwen3-ASR-1.7B while remaining lightweight and deployment-friendly. Furthermore, we extend the model with streaming decoding, language/dialect identification, and punctuation prediction. Currently the non-streaming models have been open sourced, and the streaming models with language/dialect identification will also be released soon.",
+      "url": "https://arxiv.org/abs/2612.19049",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+      "abstract": "arXiv:2612.19050v1 Announce Type: new \nAbstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causal phone translator as a controlled probe, we sweep 21 lookahead budgets from 0 to 640 ms with every other factor held fixed, and report five results. First, phone error rate falls smoothly at -0.045 PER per doubling (R^2 = 0.98) with no locatable knee: a piecewise fit is preferred under every axis treatment, yet the breakpoint moves between 40 and 180 ms and the narrowest bootstrap interval spans 2.6 octaves. We instead identify saturation onset near 340 ms against a repeatability floor measured from deliberate fixed-seed repeats, leaving 45.3% relative PER reduction unclaimed at a 40 ms budget. Second, a pre-specified hypothesis that vowels and approximants benefit more from future context than stops, fricatives, affricates and nasals is not supported: bootstrapping over speakers rather than phone tokens, the between-group difference is +0.040 with a 95% interval of [-0.010, +0.101]. Third, canonical-phone prediction benefits more than realized-phone transcription at matched capacity (1.55x), and more still at canonical-deviation positions (1.32x). Fourth, repeating the sweep on a second causalised encoder changes the answer: wav2vec 2.0 starts within 0.011 PER of WavLM at zero lookahead yet gains 3.9% from 640 ms against WavLM's 63.3%, with a weak non-monotonic response (R^2 = 0.10 against 0.99) reproduced at a second seed and unchanged at five times the training budget. Neither the exchange rate nor the curve shape is a universal property of the task. Fifth, per-chunk compute depends only weakly on lookahead, moving at most 7.6% across a 17x change in algorithmic latency. We release the harness and per-condition outputs.",
+      "url": "https://arxiv.org/abs/2612.19050",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Source inversion: finding sources through internal language-model representations",
+      "abstract": "arXiv:2612.19088v1 Announce Type: new \nAbstract: When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in a response. Previous studies found that models are often capable of regenerating text from pre-training data almost verbatim when given a partial prompt, supporting the view that substantial source-specific information is retained in their weights. This finding correlates with a view of language models as building lossy compressions of their training data. We start with a simple question: if the weights encode information about training data, can we use them to identify sources? Concretely, we study how to use a model's internal representations or hidden states to recover training data sources associated with a model's response to a prompt. We investigate three transformer-based models. First, we use a simple, Llama-like model to explain our ideas. Then we scale up to OLMo-2, which is a family of open-weight models with full access to training data, along with GenSLMs (genome-scale language models) to show that this works beyond just language prediction. The key message is that the output from the transformer blocks, averaged over prompt tokens, is a useful signature for sources in pre-training data. Using these signatures, we demonstrate the ability to accurately identify source data associated with example prompts. In a benchmark of around 1M text documents, OLMo-2 7B places correct source documents among the first 10 candidates for 88.70\\% of query passages. In a million-gene GenSLMs collection, a single averaged vector recovers the correct protein family for 97.3\\% of query genes. Together, these results show that language models can supply compact, effective source indices from their own representations.",
+      "url": "https://arxiv.org/abs/2612.19088",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "abstract": "arXiv:2612.19103v1 Announce Type: new \nAbstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5 LLM-judge rubrics hit a ceiling on short synthetic stories. We train five Arabic Transformer language models from scratch across a 40x parameter range (0.74M to 29.89M) on a fixed 76.8M-token budget (six epochs over 50,003 synthetic Modern Standard Arabic stories), retrain all five models from a second random seed, and compare against a token-level 5-gram baseline and a high-learning-rate 0.74M control. On 50 human-rated corpus stories, a 70B LLM judge assigns 5.00 +/- 0.00 on grammar and consistency ($\\rho = 0.000$) while inflating creativity by +1.48 points. We therefore measure scaling directly with deterministic rules on two axes: surface form and lexical diversity (positional orthography, syntactically locked gender agreement, and length-invariant MATTR-50), and discourse entity persistence (whether named characters are sustained beyond one mention). Across both seeds, the two axes separate. MATTR-50 stays flat from 0.844 ([0.839, 0.848]) at 0.74M to 0.840 ([0.835, 0.845]) at 29.89M, and orthographic plus agreement errors stay below 0.05 per 100 words across the five ladder rungs (0.052 in the high-LR control; 0.001 in the 5-gram baseline). Entity tracking scales with capacity: single-mention abandoned characters fall from 58.3% (5-gram) and 30.9% at 0.74M (19.9% at lr = 2e-3) to 6.9% at 29.89M ($p = 0.0001$; second seed: 20.0% to 9.9%, $p = 0.0089$), with <0.1% verbatim 12-gram corpus overlap. At fixed data, added parameters buy long-range entity tracking, not broader vocabulary or cleaner local surface form.",
+      "url": "https://arxiv.org/abs/2612.19103",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+      "abstract": "arXiv:2612.19185v1 Announce Type: new \nAbstract: Existing Indic benchmarks primarily evaluate language understanding and general knowledge, with limited attention to the literature and culture of individual languages. This study evaluated five large language models (LLMs) under closed-book conditions on 745 questions from five UGC-NET Punjabi examinations conducted between 2023 and 2026, using the official answer keys for automated scoring. Claude achieved the highest accuracy in every examination, alone or jointly, in every unit of the UGC Punjabi syllabus. The ranking remained stable across examinations, and all five models exceeded the unreserved Junior Research Fellowship (JRF) cutoff each time. Performance diverged sharply by content: accuracy was 84-93% on Punjabi linguistics and reading comprehension but 48-91% on literature, culture and other subject knowledge, which accounted for most errors. Inter-model agreement and self-assessed difficulty proved useful indicators of answer reliability. In a follow-up on the 42 most difficult Paper II questions, web search improved all five models, and the sources they cited flagged probable errors in two official answer keys. To the best of our knowledge, this is the first comprehensive evaluation of LLMs on complete UGC-NET Punjabi examinations with syllabus-unit-wise and search-enabled analyses. The methodology can be extended to other languages and disciplines.",
+      "url": "https://arxiv.org/abs/2612.19185",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+      "abstract": "arXiv:2612.19281v1 Announce Type: new \nAbstract: Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of the studies and revealing several drawbacks. We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violation categories. We also report other flawed practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse schemes for assessing the success or failure of the attacks. These issues invalidate frequent claims in the studies that their resulting jailbreaking risks are aligned with human perception. For each of those problems, we provide suggestions on how to overcome them based on literature observations and novel methods that we propose. We hope that future research will consider our recommendations for more accurate and cross-interpretable jailbreaking evaluations.",
+      "url": "https://arxiv.org/abs/2612.19281",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models",
+      "abstract": "arXiv:2612.19300v1 Announce Type: new \nAbstract: Evaluating language models through their judgments of natural-language statements often assumes that an incorrect answer indicates a failure of semantic competence. Such errors may instead reflect difficulties in recovering facts, recognizing constructions, or producing the requested response. We examine this problem through plural homogeneity, a phenomenon in which both an affirmative plural definite such as \"The trucks are blue\" and its negation sound neither completely true nor completely false in a mixed group, unlike matched explicit-quantifier statements that retain Boolean truth values. Because binary formats rule out this truth-status gap while adding a third label invites indiscriminate overuse, reliable assessment requires holding the world fixed across constructions. To disentangle component abilities and internal representations from overt decision policies, we introduce HomoGap, comprising 3,240 truth-status items validated with 9,000 responses from 30 native-English participants alongside 540 contextual-appropriateness items that separate truth-status gaps from discourse-driven non-maximality. Across 16 instruction-tuned models, fixed-world controls uncover selective gap recognition, Boolean collapse, and overgeneralization of Neither despite strong quantifier and state-recovery performance; in a same-turn audit, DeepSeek-V4-Flash and Qwen3.5-35B-A3B report correct counts and construction labels yet misjudge 40.0% and 73.1% of items within the same response. In hidden-state probing, an answer-site probe on Qwen2.5-7B-Instruct using frame-disjoint, same-world controls achieves 99.8% accuracy on held-out frames, whereas the model resolves only 3.1% of mixed pairs natively. Models can therefore recover facts and retain decodable construction-sensitive distinctions even when overt judgments fail, confirming that matched controls are essential for semantic evaluation.",
+      "url": "https://arxiv.org/abs/2612.19300",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "abstract": "arXiv:2612.19303v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability, psychopathology, memory, drives and emotion have each been studied, no existing work integrates them into one model of a person. We then propose such a model, the \\emph{parametric human}. A persona is a vector of stable traits (the six HEXACO domains, the Dark Tetrad, general cognitive ability and disintegration, a trait of psychosis proneness), sampled from a population correlation structure, together with a state (homeostatic drives, core affect, memory and the state level of disintegration) that evolves in simulated time. A control layer updates the state with explicit equations taken from psychology and compiles it, at every step, into the conditioning of the language model through text, activation steering and decoding parameters, while a gate based on item response theory is designed to make the persona's cognitive performance follow that of a human of the same ability. We also propose a protocol to validate the realism of the resulting personas.",
+      "url": "https://arxiv.org/abs/2612.19303",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+      "abstract": "arXiv:2612.19378v1 Announce Type: new \nAbstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. First, we test the result on a second dataset from a different tutoring setting, with Qwen 2.5 (7B) and Llama 3.1 (8B) as the two agents. Again, codes with lower human inter-rater reliability were the ones on which the two agents disagreed most. Second, we undertake a novel study of codebook complexity in relation to agent disagreement. We find that agents disagreed more on codes whose definitions describe more than one indicator. Third, we test whether an agent, Qwen 2.5 (14B), can improve a codebook through disagreement-guided revision. In this experiment, agents coded the data again based on the refined codebook. We then compared those codes with human labels. Revision did not reliably improve agreement across three disagreement signals (label disagreement, semantic reasoning distance, and data ambiguity). From a minimal codebook, the first revision raised agreement with human coders, but later rounds did not reliably raise it further. Notably, with a frontier model pair, GPT-5.5 and Claude Haiku 4.5, agreement remained below baseline after every revision, potentially due to less disagreement between those models. In addition to novel measures and mechanisms for automated construct refinement during qualitative coding, we contribute renewed evidence that agent disagreement can guide which codes humans find hard to apply. Accordingly, we suggest a hybrid workflow in which agents flag ambiguous codes and humans revise them.",
+      "url": "https://arxiv.org/abs/2612.19378",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "On the Similarity of Occupations",
+      "abstract": "arXiv:2612.19405v1 Announce Type: new \nAbstract: How can we measure the similarity of two occupations? This question is relevant for a wide range of applications in vocational education and training (VET) and labor-market research. Methods for the automatic classification of job titles, the extraction of occupations from textual documents, or the analysis of vocational terminology all require a similarity metric in the background; they must be able to robustly determine whether two occupational expressions refer to closely related occupations or not.\n  In this paper, we propose an approach for measuring the similarity of occupations, taking into account two complementary types of similarity: lexical and semantic similarity. Lexical similarity captures how similar two occupational titles are with respect to their string representations. It is useful for handling spelling variants, typographical errors, and minor differences. For example, electrician and electricain (including a typo) have a high lexical similarity, as they differ only by one swapped letter. However, lexical similarity alone is insufficient for many occupational use cases, since different expressions may refer to the same or to highly similar occupations while being lexically different, for instance, software developer and programmer.\n  To address this limitation, we combine lexical and semantic similarity. While lexical similarity can be computed directly from the string representations of two occupations, semantic similarity is calculated on the basis of vector representations. Occupational titles are embedded into a numerical vector space such that semantic similarity is preserved.\n  To demonstrate the approach in practice, we also provide an online demo: https://uni-ko.de/similarity-occupations",
+      "url": "https://arxiv.org/abs/2612.19405",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+      "abstract": "arXiv:2612.19410v1 Announce Type: new \nAbstract: Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we consistently find that mutually exclusive (ME) features form interpretable groups whose members represent alternative values of a common semantic type, such as pronouns, compass directions, and languages, to name a few. These groups exhibit consistent geometric structure: their decoder directions are highly similar, placing alternative values within narrow regions of activation space. Finally, we show that these features are causally relevant to model behavior by swapping a feature with one of its ME counterparts. This replacement predictably moves the model's output toward the concept represented by the swapped feature. Together, our findings demonstrate that studying relationships among features reveals structure in model representations and mechanisms that are difficult to discover by studying features in isolation.",
+      "url": "https://arxiv.org/abs/2612.19410",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
+      "abstract": "arXiv:2612.19421v1 Announce Type: new \nAbstract: Recurrent parallel drafting leverages the multi-token predictive capabilities of looped language models, yet its effectiveness deteriorates substantially under stochastic sampling. We identify refinement--sampling mismatch as a structural source of this inefficiency, whereby independently sampled drafts may diverge from the trajectory along which recurrent computation has accumulated. Our analysis reveals trajectory coherence as a critical link between predictive fidelity and decoding efficiency. Motivated by this insight, we introduce \\textbf{C}oherent \\textbf{P}arallel \\textbf{D}rafting (\\textbf{CPD}), which integrates coupled stochastic refinement into the native latent computation of looped models. We establish lossless decoding with stateful recurrent proposals under both token-level and block-level verification for arbitrary fixed refinement budgets. Extensive experiments demonstrate that CPD improves the utilization of recurrent computation and recovers a substantial portion of the greedy--sampling gap, without additional training or model forward passes.",
+      "url": "https://arxiv.org/abs/2612.19421",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
+      "abstract": "arXiv:2612.19448v1 Announce Type: new \nAbstract: Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions for deployed models, and eliciting preferences for model alignment. Prior work has established that popular harm classifiers disagree substantially, but little is known about how these differences affect downstream outcomes. We investigate how differences between 10 harm classifiers propagate across these three applications and find uneven effects. In content moderation, some pairs of harm classifiers assign opposite labels to a majority of texts, and in intervention selection, five of six alignment interventions appear to perform best according to at least one harm classifier. In preference alignment, however, models aligned using different harm classifiers do not differ much in aggregate harm: even when two harm classifiers disagree on 55% of texts, models aligned using their judgments differ in harmful response rates by less than three percentage points. These minimal differences persist across variations in data construction, optimization, and evaluation. However, even when aggregate harm is similar across models, the content they generate may still differ. When models are aligned using harm classifiers that are more likely to flag text containing a particular content feature, such as political content or mentions of identity groups, they generate that feature less frequently. Our findings demonstrate that harm classifier choice substantially affects intended outcomes in content moderation and intervention selection, which use harm classifiers to make decisions. In preference alignment, which instead uses harm classifiers to shift model behavior, classifier choice has a minimal effect on aggregate harmful response rates but affects how often models generate particular content features.",
+      "url": "https://arxiv.org/abs/2612.19448",
+      "source": "arXiv cs.CL"
+    },
+    {
+      "title": "Mind and Moral Status Attribution in Large Language Models",
+      "abstract": "arXiv:2612.19509v1 Announce Type: new \nAbstract: Mind attribution--ascribing capacities such as consciousness, emotion, and agency to an entity--shapes human moral judgment. As LLMs increasingly mediate consequential decisions, their \"folk psychology\" of mind matters if, as in humans, it informs their moral judgments. Across four experiments with 34 instruction-tuned LLMs, we investigate the structure of mind attribution, its representational basis, and its causal relationship to moral-status judgment. In Experiment 1, adapting Gray, Gray, and Wegner's (2007) mind-perception survey, we show that LLMs inherit the relational map of human mind perception, with a bias toward Agency over Experience. In Experiment 2, representational similarity analysis of hidden states elicited by the non-evaluative prompt \"Think about {entity}\" shows that this map is spontaneously evoked when an entity appears in a prompt. In Experiment 3, using Gray et al.'s moral judgment survey, we find that the degree of mind a model attributes to an entity predicts its moral judgments, with Gray's human dissociation appearing as a directional tendency. Experiment 4 establishes a causal link by ablating the subspace encoding mind perception and measuring disruption to mind and moral judgments of novel entities relative to unrelated judgments. At each model's best-fitting subspace, 10 of 34 models show high mind selectivity (mind judgments disrupted more than control judgments in at least 6 of 8 comparisons), and across models, the mind selectivity of the intervention predicts its disruption of moral judgment (r = 0.40 among the most mind-selective models; r = 0.51 for a single subspace fit on an expanded set of 120 entities). Taken together, LLMs inherit the relational geometry of human mind perception, deploy it spontaneously when thinking about an entity, and use it when deciding who deserves protection or blame.",
+      "url": "https://arxiv.org/abs/2612.19509",
+      "source": "arXiv cs.CL"
+    }
+  ],
+  "github_repos": [
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "stars": "1,689 stars today",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "stars": "671 stars today",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you"
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "stars": "321 stars today",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets"
+    },
+    {
+      "repo": "Anjok07/ultimatevocalremovergui",
+      "stars": "137 stars today",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "description": "GUI for a Vocal Remover that uses Deep Neural Networks."
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "stars": "761 stars today",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "stars": "271 stars today",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer."
+    },
+    {
+      "repo": "openai/skills",
+      "stars": "509 stars today",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex"
+    },
+    {
+      "repo": "beenuar/AiSOC",
+      "stars": "175 stars today",
+      "url": "https://github.com/beenuar/AiSOC",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue."
+    },
+    {
+      "repo": "oraios/serena",
+      "stars": "40 stars today",
+      "url": "https://github.com/oraios/serena",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent"
+    },
+    {
+      "repo": "VectifyAI/PageIndex",
+      "stars": "77 stars today",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG"
+    }
+  ],
+  "hf_models": [
+    {
+      "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 22018,
+      "likes": 2658,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "model_id": "Qwen/Qwen4-35B-A3B",
+      "downloads": 331870,
+      "likes": 9828,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "model_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 12116254,
+      "likes": 3763,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "model_id": "ideogram-ai/Ideogram-4.6-dev",
+      "downloads": 7989,
+      "likes": 1167,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    },
+    {
+      "model_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 4766974,
+      "likes": 2231,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "model_id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 31858394,
+      "likes": 3959,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "model_id": "ACE-Music/ACE-Music-V1-Flash",
+      "downloads": 6745,
+      "likes": 813,
+      "pipeline_tag": "text-to-audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "model_id": "Nanbeige/Nanbeige4.3-3B",
+      "downloads": 14787,
+      "likes": 1549,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+    },
+    {
+      "model_id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "downloads": 384341,
+      "likes": 990,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    },
+    {
+      "model_id": "ukisai/Swift-Qwen4-35B-A3B",
+      "downloads": 4050,
+      "likes": 533,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+    },
+    {
+      "model_id": "CohereLabs/cohere-transcribe-2.0",
+      "downloads": 33259,
+      "likes": 1070,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+      "model_id": "google/magenta-realtime-3",
+      "downloads": 19452,
+      "likes": 555,
+      "pipeline_tag": "audio-to-audio",
+      "url": "https://huggingface.co/google/magenta-realtime-3"
+    },
+    {
+      "model_id": "thinkingmachines/Inkling-2-Mini-Base",
+      "downloads": 5783,
+      "likes": 406,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    },
+    {
+      "model_id": "SteelmanLabs/Dexter-1-0.8B",
+      "downloads": 1572,
+      "likes": 448,
+      "pipeline_tag": "robotics",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+    },
+    {
+      "model_id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "downloads": 1241772,
+      "likes": 557,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
+    },
+    {
+      "model_id": "Lightricks/LTX-2.5",
+      "downloads": 3297334,
+      "likes": 15717,
+      "pipeline_tag": "image-to-video",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "model_id": "Cloudflare/clef-2",
+      "downloads": 2170,
+      "likes": 367,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Cloudflare/clef-2"
+    },
+    {
+      "model_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "downloads": 6740275,
+      "likes": 1266,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+    },
+    {
+      "model_id": "baidu/Unlimited-SVG",
+      "downloads": 44080,
+      "likes": 3332,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "model_id": "BILGEM-AI/Bilge-9B-base",
+      "downloads": 5710,
+      "likes": 518,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base"
+    }
+  ]
+}
