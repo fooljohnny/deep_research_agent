@@ -1,0 +1,193 @@
+02:34:30  INFO      cloud-daily-insight  Log file: /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/logs/2026-12-22.log
+02:34:30  INFO      cloud-daily-insight  === Cloud Daily Insight Pipeline — 2026-12-22 ===
+02:34:30  INFO      cloud-daily-insight  [1/5] Fetching content from all sources …
+02:34:30  INFO      fetch  Fetching RSS: AWS Blog …
+02:34:30  INFO      fetch    → AWS Blog: 10 new item(s)
+02:34:30  INFO      fetch  Fetching RSS: Google Cloud Blog …
+02:34:31  INFO      fetch    → Google Cloud Blog: 10 new item(s)
+02:34:31  INFO      fetch  Fetching RSS: Microsoft Azure Blog …
+02:34:32  INFO      fetch    → Microsoft Azure Blog: 10 new item(s)
+02:34:32  INFO      fetch  Fetching RSS: Alibaba Cloud Blog …
+02:34:35  INFO      fetch    → Alibaba Cloud Blog: 0 new item(s)
+02:34:35  INFO      fetch  Fetching RSS: 火山引擎博客 …
+02:34:38  INFO      fetch    → 火山引擎博客: 6 new item(s)
+02:34:38  INFO      fetch  Fetching RSS: Salesforce Blog …
+02:34:38  INFO      fetch    → Salesforce Blog: 10 new item(s)
+02:34:38  INFO      fetch  Fetching RSS: ServiceNow Blog …
+02:34:38  INFO      fetch    → ServiceNow Blog: 0 new item(s)
+02:34:38  INFO      fetch  Fetching RSS: Adobe Blog …
+02:34:38  INFO      fetch    → Adobe Blog: 0 new item(s)
+02:34:38  INFO      fetch  Fetching RSS: Workday Blog …
+02:34:39  INFO      fetch    → Workday Blog: 0 new item(s)
+02:34:39  INFO      fetch  Fetching RSS: Zoom Blog …
+02:35:18  INFO      fetch    → Zoom Blog: 0 new item(s)
+02:35:18  INFO      fetch  Fetching RSS: Slack Blog …
+02:35:18  INFO      fetch    → Slack Blog: 0 new item(s)
+02:35:18  INFO      fetch  Fetching RSS: HubSpot Blog …
+02:35:19  INFO      fetch    → HubSpot Blog: 10 new item(s)
+02:35:19  INFO      fetch  Fetching RSS: Zendesk Blog …
+02:35:20  INFO      fetch    → Zendesk Blog: 0 new item(s)
+02:35:20  INFO      fetch  Fetching RSS: TechCrunch …
+02:35:20  INFO      fetch    → TechCrunch: 10 new item(s)
+02:35:20  INFO      fetch  Fetching RSS: VentureBeat Enterprise …
+02:35:20  INFO      fetch    → VentureBeat Enterprise: 0 new item(s)
+02:35:20  INFO      fetch  Fetching RSS: The Register …
+02:35:21  INFO      fetch    → The Register: 10 new item(s)
+02:35:21  INFO      fetch  Fetching RSS: Cloudflare Blog …
+02:35:21  INFO      fetch    → Cloudflare Blog: 10 new item(s)
+02:35:21  INFO      fetch  Fetching Tencent Cloud Blog (scrape) …
+02:35:24  INFO      fetch    → Tencent Cloud Blog: 1 new item(s)
+02:35:24  INFO      fetch  Fetching 火山引擎 Blog (scrape) …
+02:35:26  INFO      fetch    → 火山引擎 Blog: 0 new item(s)
+02:35:26  INFO      fetch  Total fresh items: 87
+02:35:26  INFO      cloud-daily-insight  Collected 87 fresh article(s).
+02:35:26  INFO      cloud-daily-insight  Fetching metrics snapshot for insight …
+02:35:56  INFO      metrics  Metrics saved: /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/data/metrics/2026-12-22.json
+02:35:56  INFO      metrics  Metrics report: Cloud=延续, SaaS=延续
+02:35:56  INFO      cloud-daily-insight  [2/5] Running structural change analysis …
+02:35:56  INFO      analyze  Stage-1: 87 articles → 3 batch(es), 30 per batch, model=openai/gpt-oss-120b
+02:35:56  INFO      analyze  Analyzing batch 1/3 (30 articles) …
+02:35:56  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:36:01  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:36:01  INFO      analyze  Waiting 65s for TPM buffer before next batch …
+02:37:06  INFO      analyze  Analyzing batch 2/3 (30 articles) …
+02:37:06  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:37:10  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:37:10  INFO      analyze  Waiting 65s for TPM buffer before next batch …
+02:38:15  INFO      analyze  Analyzing batch 3/3 (27 articles) …
+02:38:15  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:38:20  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:38:20  INFO      analyze  Waiting 65s before merge …
+02:39:25  INFO      analyze  Merging 3 batch analyses …
+02:39:25  INFO      analyze  Pairwise merge step 1: merging 2 of 3 remaining …
+02:39:25  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:39:30  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:39:30  INFO      analyze  Final pairwise merge of 2 analyses …
+02:39:30  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:39:30  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+02:39:30  INFO      openai._base_client  Retrying request to /chat/completions in 12.000000 seconds
+02:39:42  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+02:39:42  INFO      openai._base_client  Retrying request to /chat/completions in 2.000000 seconds
+02:39:44  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+02:39:44  WARNING   llm_client  Rate limit 429, waiting 65s before retry (1/3) …
+02:40:55  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:40:55  INFO      analyze  Stage-1 complete: 2026 年底云计算结构性转型：AI 原生无服务器、Agentic AI 与安全合规新趋势  (tokens: 18699 prompt + 14355 completion = 33054 total)
+02:40:55  INFO      analyze  Core insight: 2026 年底，云计算同步进入 AI 原生高性能无服务器化与安全驱动的 Agentic AI 时代，AWS 与 Azure 分别推出 GPU 支持的 Lambda 与 Cobalt 200 VM，标志着算力与合规双轮驱动的结构性转型。
+02:40:55  INFO      cloud-daily-insight  Title: 2026 年底云计算结构性转型：AI 原生无服务器、Agentic AI 与安全合规新趋势
+02:40:55  INFO      cloud-daily-insight  Keywords: AWS, Azure, Google Cloud, Lambda GPU, Serverless, AI infrastructure, post-quantum cryptography, agentic AI, Cloudflare, Spanner Graph, Azure Catalyst, Local Zone
+02:40:55  INFO      cloud-daily-insight  [3/5] Comparing against historical trends …
+02:40:55  INFO      trend  Loaded 28 historical record(s) (up to 30 days back)
+02:40:55  INFO      trend  Trend report: 9 signal(s) — 基础设施(continuous_trend), 应用层(continuous_trend), 资本信号(continuous_trend), 风险信号(continuous_trend), 技术层(sudden_spike)
+02:40:55  INFO      trend  Overall novelty: 0.419
+02:40:55  INFO      trend  History saved: /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/data/history/2026-12-22.json
+02:40:55  INFO      cloud-daily-insight  [4/5] Generating trend charts …
+02:40:55  INFO      matplotlib.font_manager  Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+02:40:56  INFO      matplotlib.font_manager  generated new fontManager
+02:40:58  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/content/charts/2026-12-22_cloud_novelty.png
+02:40:58  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/content/charts/2026-12-22_saas_novelty.png
+02:40:58  INFO      cloud-daily-insight  Waiting 65s for TPM buffer before Stage-2 …
+02:42:03  INFO      cloud-daily-insight  [5/5] Generating Markdown insight post …
+02:42:03  INFO      generate  Sending analysis + trends to LLM (openai/gpt-oss-120b) for Stage-2 generation …
+02:42:03  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:42:08  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:42:08  INFO      generate  Blog post written to /home/runner/work/deep_research_agent/deep_research_agent/cloud-daily-insight/content/2026-12-22.md (5526 chars)  (tokens: 3666 prompt + 2771 completion = 6437 total)
+02:42:08  INFO      cloud-daily-insight  === Pipeline complete (458.9s) ===
+
+========================================================================
+  PIPELINE SUMMARY — 2026-12-22
+========================================================================
+
+  Total elapsed:       458.9s
+  Blog post:           content/2026-12-22.md (5,526 chars)
+  Log file:            logs/2026-12-22.log
+
+  ── Fetch ─────────────────────────────────────────────────
+  Sources:             19 (10 ok, 9 fail)
+  Articles fetched:    117
+  New (after dedup):   87
+  Fetch time:          56.5s
+
+  Source                       Method  Status Fetched   New   Time
+  ──────────────────────────── ─────── ───── ─────── ───── ──────
+  AWS Blog                     RSS     ok         15    10   0.2s
+  Google Cloud Blog            RSS     ok         15    10   1.7s
+  Microsoft Azure Blog         RSS     ok         10    10   0.2s
+  Alibaba Cloud Blog           RSS     fail        0     0   3.2s
+  火山引擎博客                       RSS     ok          6     6   3.0s
+  Salesforce Blog              RSS     ok         10    10   0.3s
+  ServiceNow Blog              RSS     fail        0     0   0.2s
+  Adobe Blog                   RSS     fail        0     0   0.2s
+  Workday Blog                 RSS     fail        0     0   0.2s
+  Zoom Blog                    RSS     fail        0     0  39.2s
+  Slack Blog                   RSS     fail        0     0   0.1s
+  HubSpot Blog                 RSS     ok         15    10   1.4s
+  Zendesk Blog                 RSS     fail        0     0   0.6s
+  TechCrunch                   RSS     ok         15    10   0.1s
+  VentureBeat Enterprise       RSS     fail        0     0   0.1s
+  The Register                 RSS     ok         15    10   0.9s
+  Cloudflare Blog              RSS     ok         15    10   0.2s
+  Tencent Cloud Blog           scrape  ok          1     1   2.8s
+  火山引擎 Blog                    scrape  fail        0     0   2.0s
+
+  ── LLM Token Usage ───────────────────────────────────────
+  Model:               openai/gpt-oss-120b
+  Stage-1 (analyze):   18,699 prompt + 14,355 completion =  33,054 total
+  Stage-2 (generate):   3,666 prompt +  2,771 completion =   6,437 total
+  Grand total tokens:   39,491
+
+  ── Trend Analysis ────────────────────────────────────────
+  History days:        28
+  Has enough history:  True
+  Trend signals:       9
+  Overall novelty:     0.419
+  New keywords:        Local Zone, post-quantum cryptography
+  Rising keywords:     Azure, Cloudflare, Google Cloud
+  Fading keywords:     AlloyDB Omni, AlloyDB ScaNN, ByteHouse, Cloudflare Search for Agents, Cobalt 200 VM, Cortex Framework, DataLeap, Managed Lustre, Zero Trust
+
+========================================================================
+02:42:08  INFO      cloud-daily-insight  ========================================================================
+02:42:08  INFO      cloud-daily-insight  PIPELINE SUMMARY — 2026-12-22
+02:42:08  INFO      cloud-daily-insight  ========================================================================
+02:42:08  INFO      cloud-daily-insight  Total elapsed:       458.9s
+02:42:08  INFO      cloud-daily-insight  Blog post:           content/2026-12-22.md (5,526 chars)
+02:42:08  INFO      cloud-daily-insight  Log file:            logs/2026-12-22.log
+02:42:08  INFO      cloud-daily-insight  ── Fetch ─────────────────────────────────────────────────
+02:42:08  INFO      cloud-daily-insight  Sources:             19 (10 ok, 9 fail)
+02:42:08  INFO      cloud-daily-insight  Articles fetched:    117
+02:42:08  INFO      cloud-daily-insight  New (after dedup):   87
+02:42:08  INFO      cloud-daily-insight  Fetch time:          56.5s
+02:42:08  INFO      cloud-daily-insight  Source                       Method  Status Fetched   New   Time
+02:42:08  INFO      cloud-daily-insight  ──────────────────────────── ─────── ───── ─────── ───── ──────
+02:42:08  INFO      cloud-daily-insight  AWS Blog                     RSS     ok         15    10   0.2s
+02:42:08  INFO      cloud-daily-insight  Google Cloud Blog            RSS     ok         15    10   1.7s
+02:42:08  INFO      cloud-daily-insight  Microsoft Azure Blog         RSS     ok         10    10   0.2s
+02:42:08  INFO      cloud-daily-insight  Alibaba Cloud Blog           RSS     fail        0     0   3.2s
+02:42:08  INFO      cloud-daily-insight  火山引擎博客                       RSS     ok          6     6   3.0s
+02:42:08  INFO      cloud-daily-insight  Salesforce Blog              RSS     ok         10    10   0.3s
+02:42:08  INFO      cloud-daily-insight  ServiceNow Blog              RSS     fail        0     0   0.2s
+02:42:08  INFO      cloud-daily-insight  Adobe Blog                   RSS     fail        0     0   0.2s
+02:42:08  INFO      cloud-daily-insight  Workday Blog                 RSS     fail        0     0   0.2s
+02:42:08  INFO      cloud-daily-insight  Zoom Blog                    RSS     fail        0     0  39.2s
+02:42:08  INFO      cloud-daily-insight  Slack Blog                   RSS     fail        0     0   0.1s
+02:42:08  INFO      cloud-daily-insight  HubSpot Blog                 RSS     ok         15    10   1.4s
+02:42:08  INFO      cloud-daily-insight  Zendesk Blog                 RSS     fail        0     0   0.6s
+02:42:08  INFO      cloud-daily-insight  TechCrunch                   RSS     ok         15    10   0.1s
+02:42:08  INFO      cloud-daily-insight  VentureBeat Enterprise       RSS     fail        0     0   0.1s
+02:42:08  INFO      cloud-daily-insight  The Register                 RSS     ok         15    10   0.9s
+02:42:08  INFO      cloud-daily-insight  Cloudflare Blog              RSS     ok         15    10   0.2s
+02:42:08  INFO      cloud-daily-insight  Tencent Cloud Blog           scrape  ok          1     1   2.8s
+02:42:08  INFO      cloud-daily-insight  火山引擎 Blog                    scrape  fail        0     0   2.0s
+02:42:08  INFO      cloud-daily-insight  ── LLM Token Usage ───────────────────────────────────────
+02:42:08  INFO      cloud-daily-insight  Model:               openai/gpt-oss-120b
+02:42:08  INFO      cloud-daily-insight  Stage-1 (analyze):   18,699 prompt + 14,355 completion =  33,054 total
+02:42:08  INFO      cloud-daily-insight  Stage-2 (generate):   3,666 prompt +  2,771 completion =   6,437 total
+02:42:08  INFO      cloud-daily-insight  Grand total tokens:   39,491
+02:42:08  INFO      cloud-daily-insight  ── Trend Analysis ────────────────────────────────────────
+02:42:08  INFO      cloud-daily-insight  History days:        28
+02:42:08  INFO      cloud-daily-insight  Has enough history:  True
+02:42:08  INFO      cloud-daily-insight  Trend signals:       9
+02:42:08  INFO      cloud-daily-insight  Overall novelty:     0.419
+02:42:08  INFO      cloud-daily-insight  New keywords:        Local Zone, post-quantum cryptography
+02:42:08  INFO      cloud-daily-insight  Rising keywords:     Azure, Cloudflare, Google Cloud
+02:42:08  INFO      cloud-daily-insight  Fading keywords:     AlloyDB Omni, AlloyDB ScaNN, ByteHouse, Cloudflare Search for Agents, Cobalt 200 VM, Cortex Framework, DataLeap, Managed Lustre, Zero Trust
+02:42:08  INFO      cloud-daily-insight  ========================================================================
