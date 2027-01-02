@@ -1,0 +1,155 @@
+02:29:18  INFO      ai-daily-insight  Log file: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/logs/2027-01-02.log
+02:29:18  INFO      ai-daily-insight  === AI Daily Insight Pipeline — 2027-01-02 ===
+02:29:18  INFO      ai-daily-insight  [1/5] Fetching content from all sources …
+02:29:18  INFO      fetch  Fetching RSS: arXiv cs.AI …
+02:29:18  INFO      fetch    → arXiv cs.AI: 10 new item(s)
+02:29:18  INFO      fetch  Fetching RSS: arXiv cs.LG …
+02:29:18  INFO      fetch    → arXiv cs.LG: 10 new item(s)
+02:29:18  INFO      fetch  Fetching RSS: arXiv cs.CL …
+02:29:18  INFO      fetch    → arXiv cs.CL: 10 new item(s)
+02:29:18  INFO      fetch  Fetching RSS: OpenAI Blog …
+02:29:19  INFO      fetch    → OpenAI Blog: 0 new item(s)
+02:29:19  INFO      fetch  Fetching RSS: Google DeepMind Blog …
+02:29:19  INFO      fetch    → Google DeepMind Blog: 0 new item(s)
+02:29:19  INFO      fetch  Fetching RSS: Google AI Blog …
+02:29:19  INFO      fetch    → Google AI Blog: 0 new item(s)
+02:29:19  INFO      fetch  Fetching RSS: TechCrunch AI …
+02:29:19  INFO      fetch    → TechCrunch AI: 1 new item(s)
+02:29:19  INFO      fetch  Fetching RSS: VentureBeat AI …
+02:29:19  INFO      fetch    → VentureBeat AI: 0 new item(s)
+02:29:19  INFO      fetch  Fetching RSS: Crunchbase News …
+02:29:20  INFO      fetch    → Crunchbase News: 0 new item(s)
+02:29:20  INFO      fetch  Fetching Anthropic Blog …
+02:29:20  INFO      fetch    → Anthropic Blog: 0 new item(s)
+02:29:20  INFO      fetch  Fetching Meta AI Blog …
+02:29:21  INFO      fetch    → Meta AI Blog: 0 new item(s)
+02:29:21  INFO      fetch  Fetching GitHub Trending (AI/ML) …
+02:29:23  INFO      fetch    → GitHub Trending: 1 new item(s)
+02:29:23  INFO      fetch  Fetching HuggingFace Trending Models …
+02:29:23  INFO      fetch    → HuggingFace Trending: 2 new item(s)
+02:29:23  INFO      fetch  Total fresh items: 34
+02:29:23  INFO      ai-daily-insight  Collected 34 fresh article(s).
+02:29:23  INFO      ai-daily-insight  Fetching metrics snapshot for insight …
+02:29:24  INFO      metrics  Metrics saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/metrics/2027-01-02.json
+02:29:24  INFO      metrics  Metrics report: arXiv=延续, GitHub=12, HF=20
+02:29:24  INFO      ai-daily-insight  [2/5] Running structural change analysis …
+02:29:24  INFO      analyze  Stage-1: 34 articles → 2 batch(es), 30 per batch, model=openai/gpt-oss-120b
+02:29:24  INFO      analyze  Analyzing batch 1/2 (30 articles) …
+02:29:24  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:29:28  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:29:28  INFO      analyze  Waiting 65s for TPM buffer before next batch …
+02:30:33  INFO      analyze  Analyzing batch 2/2 (4 articles) …
+02:30:33  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:30:35  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:30:35  INFO      analyze  Waiting 65s before merge …
+02:31:40  INFO      analyze  Merging 2 batch analyses …
+02:31:40  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:31:44  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:31:44  INFO      analyze  Stage-1 complete: AI结构性变动全景：推理成本下降、合规风险上升与多领域应用渗透  (tokens: 8352 prompt + 6723 completion = 15075 total)
+02:31:44  INFO      analyze  Core insight: AI正通过缓存与提示压缩显著降低推理成本，同时监管与伦理风险在跨领域应用中同步升温，标志着效率与合规双驱动的结构性转型
+02:31:44  INFO      ai-daily-insight  Title: AI结构性变动全景：推理成本下降、合规风险上升与多领域应用渗透
+02:31:44  INFO      ai-daily-insight  Keywords: SLMCoach, TokenDSP, Prompt Compression, Agentic-Bug-Hunter, EU AI Act, Predictive Coding, MedParity, clinical LLM, multilingual LLM, bias mitigation, AI ethics, speech dataset, LLM
+02:31:44  INFO      ai-daily-insight  [3/5] Comparing against historical trends …
+02:31:44  INFO      trend  Loaded 21 historical record(s) (up to 30 days back)
+02:31:44  INFO      trend  Trend report: 1 signal(s) — 风险信号(emerging_topic)
+02:31:44  INFO      trend  Overall novelty: 0.570
+02:31:44  INFO      trend  History saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/data/history/2027-01-02.json
+02:31:44  INFO      ai-daily-insight  [4/5] Generating trend charts …
+02:31:45  INFO      matplotlib.font_manager  Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+02:31:47  INFO      matplotlib.font_manager  generated new fontManager
+02:31:48  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2027-01-02_arxiv_capability.png
+02:31:48  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2027-01-02_github_stars.png
+02:31:48  INFO      charts  Chart saved: /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/charts/2027-01-02_hf_downloads.png
+02:31:48  INFO      ai-daily-insight  [5/5] Generating Markdown insight post …
+02:31:48  INFO      generate  Sending analysis + trends to LLM (openai/gpt-oss-120b) for Stage-2 generation …
+02:31:48  INFO      llm_client  LLM provider: groq  base_url: https://api.groq.com/openai/v1
+02:31:48  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+02:31:48  INFO      openai._base_client  Retrying request to /chat/completions in 25.000000 seconds
+02:32:17  INFO      httpx  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+02:32:17  INFO      generate  Blog post written to /home/runner/work/deep_research_agent/deep_research_agent/ai-daily-insight/content/2027-01-02.md (4270 chars)  (tokens: 4546 prompt + 2345 completion = 6891 total)
+02:32:17  INFO      ai-daily-insight  === Pipeline complete (179.4s) ===
+
+========================================================================
+  PIPELINE SUMMARY — 2027-01-02
+========================================================================
+
+  Total elapsed:       179.4s
+  Blog post:           content/2027-01-02.md (4,270 chars)
+  Log file:            logs/2027-01-02.log
+
+  ── Fetch ─────────────────────────────────────────────────
+  Sources:             13 (12 ok, 1 fail)
+  Articles fetched:    167
+  New (after dedup):   34
+  Fetch time:          5.1s
+
+  Source                       Method  Status Fetched   New   Time
+  ──────────────────────────── ─────── ───── ─────── ───── ──────
+  arXiv cs.AI                  RSS     ok         15    10   0.2s
+  arXiv cs.LG                  RSS     ok         15    10   0.2s
+  arXiv cs.CL                  RSS     ok         15    10   0.1s
+  OpenAI Blog                  RSS     ok         15     0   0.6s
+  Google DeepMind Blog         RSS     ok         15     0   0.2s
+  Google AI Blog               RSS     ok         15     0   0.4s
+  TechCrunch AI                RSS     ok         15     1   0.1s
+  VentureBeat AI               RSS     fail        0     0   0.1s
+  Crunchbase News              RSS     ok         10     0   0.1s
+  Anthropic Blog               scrape  ok         15     0   0.2s
+  Meta AI Blog                 scrape  ok         10     0   1.6s
+  GitHub Trending              scrape  ok         12     1   1.2s
+  HuggingFace Trending         API     ok         15     2   0.1s
+
+  ── LLM Token Usage ───────────────────────────────────────
+  Model:               openai/gpt-oss-120b
+  Stage-1 (analyze):    8,352 prompt +  6,723 completion =  15,075 total
+  Stage-2 (generate):   4,546 prompt +  2,345 completion =   6,891 total
+  Grand total tokens:   21,966
+
+  ── Trend Analysis ────────────────────────────────────────
+  History days:        21
+  Has enough history:  True
+  Trend signals:       1
+  Overall novelty:     0.57
+  New keywords:        AI ethics, Agentic-Bug-Hunter, EU AI Act, MedParity, Predictive Coding, Prompt Compression, SLMCoach, TokenDSP, bias mitigation, clinical LLM
+  Fading keywords:     Nvidia, multimodal
+
+========================================================================
+02:32:17  INFO      ai-daily-insight  ========================================================================
+02:32:17  INFO      ai-daily-insight  PIPELINE SUMMARY — 2027-01-02
+02:32:17  INFO      ai-daily-insight  ========================================================================
+02:32:17  INFO      ai-daily-insight  Total elapsed:       179.4s
+02:32:17  INFO      ai-daily-insight  Blog post:           content/2027-01-02.md (4,270 chars)
+02:32:17  INFO      ai-daily-insight  Log file:            logs/2027-01-02.log
+02:32:17  INFO      ai-daily-insight  ── Fetch ─────────────────────────────────────────────────
+02:32:17  INFO      ai-daily-insight  Sources:             13 (12 ok, 1 fail)
+02:32:17  INFO      ai-daily-insight  Articles fetched:    167
+02:32:17  INFO      ai-daily-insight  New (after dedup):   34
+02:32:17  INFO      ai-daily-insight  Fetch time:          5.1s
+02:32:17  INFO      ai-daily-insight  Source                       Method  Status Fetched   New   Time
+02:32:17  INFO      ai-daily-insight  ──────────────────────────── ─────── ───── ─────── ───── ──────
+02:32:17  INFO      ai-daily-insight  arXiv cs.AI                  RSS     ok         15    10   0.2s
+02:32:17  INFO      ai-daily-insight  arXiv cs.LG                  RSS     ok         15    10   0.2s
+02:32:17  INFO      ai-daily-insight  arXiv cs.CL                  RSS     ok         15    10   0.1s
+02:32:17  INFO      ai-daily-insight  OpenAI Blog                  RSS     ok         15     0   0.6s
+02:32:17  INFO      ai-daily-insight  Google DeepMind Blog         RSS     ok         15     0   0.2s
+02:32:17  INFO      ai-daily-insight  Google AI Blog               RSS     ok         15     0   0.4s
+02:32:17  INFO      ai-daily-insight  TechCrunch AI                RSS     ok         15     1   0.1s
+02:32:17  INFO      ai-daily-insight  VentureBeat AI               RSS     fail        0     0   0.1s
+02:32:17  INFO      ai-daily-insight  Crunchbase News              RSS     ok         10     0   0.1s
+02:32:17  INFO      ai-daily-insight  Anthropic Blog               scrape  ok         15     0   0.2s
+02:32:17  INFO      ai-daily-insight  Meta AI Blog                 scrape  ok         10     0   1.6s
+02:32:17  INFO      ai-daily-insight  GitHub Trending              scrape  ok         12     1   1.2s
+02:32:17  INFO      ai-daily-insight  HuggingFace Trending         API     ok         15     2   0.1s
+02:32:17  INFO      ai-daily-insight  ── LLM Token Usage ───────────────────────────────────────
+02:32:17  INFO      ai-daily-insight  Model:               openai/gpt-oss-120b
+02:32:17  INFO      ai-daily-insight  Stage-1 (analyze):    8,352 prompt +  6,723 completion =  15,075 total
+02:32:17  INFO      ai-daily-insight  Stage-2 (generate):   4,546 prompt +  2,345 completion =   6,891 total
+02:32:17  INFO      ai-daily-insight  Grand total tokens:   21,966
+02:32:17  INFO      ai-daily-insight  ── Trend Analysis ────────────────────────────────────────
+02:32:17  INFO      ai-daily-insight  History days:        21
+02:32:17  INFO      ai-daily-insight  Has enough history:  True
+02:32:17  INFO      ai-daily-insight  Trend signals:       1
+02:32:17  INFO      ai-daily-insight  Overall novelty:     0.57
+02:32:17  INFO      ai-daily-insight  New keywords:        AI ethics, Agentic-Bug-Hunter, EU AI Act, MedParity, Predictive Coding, Prompt Compression, SLMCoach, TokenDSP, bias mitigation, clinical LLM
+02:32:17  INFO      ai-daily-insight  Fading keywords:     Nvidia, multimodal
+02:32:17  INFO      ai-daily-insight  ========================================================================
